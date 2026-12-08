@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-09",
+  "topics": [
+    {
+      "title": "미국 연준 12월 FOMC, 기준금리 추가 인상 유력",
+      "summary": "미국 연방준비제도(Fed)가 12월 FOMC에서 기준금리를 0.25%p 추가 인상할 것이라는 전망이 월가와 경제학자 다수(84%) 사이에서 우세하다. 고용이 30여년 만에 가장 약한 수준으로 둔화됐는데도 물가가 쉽게 잡히지 않는 가운데, 트럼프 대통령은 금리 인상 시 \"불쾌할 것\"이라며 연준을 거듭 압박했다. 시장의 관심은 인상 여부보다 내년 추가 인상 횟수(1회냐 2회냐)를 가리킬 점도표로 옮겨가고 있으며, 이런 기대 속에 뉴욕증시 3대 지수와 달러는 강세를 보였고 채권시장에서는 단기채 선호가 늘고 있다.",
+      "importance": "상",
+      "articles": [
+        {"title": "뉴욕증시, 기술주 반등에 3대 지수 상승…연준 금리 결정 주목 - 뉴시안", "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05ZWxpRlFVd2RhckJOUVZxcV9mZy1sbEVrTmJTU2J1cXFXOFEwVkFIcnROSE9ZZUs3T201LWlSV2ljTDdFM0l0MUdsaGhienBCVTJ0WXB3cEdtT2txUnl6TUJEWXc3NlFNWjhpeQ?oc=5", "source": "뉴시안"},
+        {"title": "[뉴욕환시] 달러, FOMC 눈치 보기에 자리 지키기 - KB Think", "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVa2FWbEFMay15WXJJYTZzOHlUZnRBbEtraWtXOU5ia3JNclZreEtIWmxTWmhrWk9hRHM5aGFfc2NLdFgwTnBFOGZaNG9KMHdKRWxwc1JSQ2xaNF9rTUppa1FqLXpiWElPc21tX0dZSjRFUQ?oc=5", "source": "KB Think"},
+        {"title": "\"Fed의 금리 인상은 실수\"…엔비디아 자사주 매입 발목? [박신영의 개장전 요것만] - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4ZmYwblNLSVpjNFM5SG1MOHpqU0stMlVWSzlyQnJkeUNQRzNxc0hhTTZVVW9tcDNxc2hIeW5IamRiRGFjSGc1TjVTRWRTcVl6QUVRaGlPaU5RQQ?oc=5", "source": "한국경제"},
+        {"title": "월가 \"12월 25bp 인상\" 한목소리…관건은 내년 한 번이냐, 두 번이냐 [Fed 워치] - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01XzVMMkxxa3lSVm1LN08wdUZqWC1sNjB6NTlEczNuVHdFSGZ6eENONjdoVHRwMHhFRkhTQVM5TEJrNThzWXlwdlBRbDlQbm9hc2pvTWVJNDBEQQ?oc=5", "source": "한국경제"},
+        {"title": "[월가 레이더] 다우 209포인트 상승…연준 금리 결정 앞두고 기술주 반등 - 포커스온경제", "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HTERwNUZWTkVJd0h6ZkNQSEZoREJxM2hnY3JuVDMzMEFqV2ozenRnTGMwcHJoWjRjUVktekd4dGxoVjk0QlZIVndTSmctOElaX1FPbmduSWNqRmFXZnVV?oc=5", "source": "포커스온경제"},
+        {"title": "달러화, 연준 금리 결정 앞두고 반등…엔·달러 160엔 넘어 - 글로벌이코노믹", "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM2k5d1BRMVItU0R5R08yVENJS2hSaGktYUFlZ2Q0cHFPS25fT2ZIN29XZktDbEFXUWdKMk1kY2xMcGl2Vm12czN6U3o2WWJkNzBrZEgtX284bHVVWlNKa3l5a1YwblFOOTFBT1hGbVYyb3NYWTVDWldfNm9oSVZudg?oc=5", "source": "글로벌이코노믹"},
+        {"title": "美 금리 인상 확실… \"채권 투자, 단기채 위주로 해야\" - 조선일보", "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQXzRJTnlhZnc1NXZLQTJZSnh0enZBMkxJeDBwSF84dFV5R2VQWXBiLVotT25XbndNdHlBRl9oaWRKSGRqWXJ0am5MZnV6SXBGR2JZOTBXUEtjZVFBbzFuYVlZQ1ZYRkRWdm5hbnZUQVctRlQ5WllfMzBqU0E2TVdOdA?oc=5", "source": "조선일보"},
+        {"title": "美 기준금리 인상 수순…AI 반도체 실적에 주목 - 연합뉴스TV", "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzc2tBamVRUmstQ25uQ3lVdk5sX0JTc3llaF9sSXdUN2xpS1lmSFNoZVFxTHVmd3BDRGo0UEYtS0dmdkdqZlBfS0hOc0JicXB1Ym9PZlFhYWwtZUpBX2lMOTBhNEhLS1k?oc=5", "source": "연합뉴스TV"},
+        {"title": "FOMC 개막…점도표에 따른 채권 투자 전략은 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjZFpxNGhZcHhvR2VZdUlWdWtuZTFwczZucUdHRkphcnk5U0JqMmNiNDIxNGxvRmxqTzJiZ0RibVZQdWhSNXRpMFZfc3lvNUh6TDcySnNacU1sZw?oc=5", "source": "한국경제"},
+        {"title": "내년 금리 오를까 내릴까? 'K점도표' 보면 알 수 있어요! - 조선일보", "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVDhJSnRlcjhaN1J1ZmhpYk9BQ0NVdVpVelRyanFkSHJpdjVrZGxjaWc0MDR1UzBZdzBuTlM2emhRbk4tSy0zOW9HTGZocnFaNDR1bVE0UzlyaXFLWFNSQXRBSmRsSmxEeWlpQVVGOXk1clZINnpEVzRkMXl3RFR0dDVFNzVwcFlNTHJJUU82SGdmNlIx?oc=5", "source": "조선일보"},
+        {"title": "[기획] 12월 FOMC…금리 인상보다 점도표 주목 - 한국금융경제신문", "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQRWkzMTVUekxyWmFPeGRfVXVkM1JqenJjZ2VUVXFXSzlfOE1WMVFWUUhzU2YtaHFpeDdGOUoycVFGbktSTzBZRXd0Z2s2ejlxU29YRHZScEtYanNvMHBNTUgyS1NhLVltelJGT9IBcEFVX3lxTE5xQWc4dHhxSE1sRkJOZDMzdk1LLTJ6MElzZW5zVnNpR0J1dUplSlpieUluQWFUYzRGRno0UEVoOGJucXprWHoyUEhoczRvX01Ba0pnQ0dsbGN6cDVsRHJKT2UwYmNKcUwxeWZ3dzU2cEc?oc=5", "source": "한국금융경제신문"},
+        {"title": "미국 연준 12월 기준금리 인상 전망 우세 : 고용 둔화와 트럼프 압박에도 물가상승세 지속 - 허프포스트코리아", "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XMjZsX3FkTllhZmsydElEc3lvUHZzaWJtWC1lUDFNNVEzMkNrNEJDRkJERGlJWWloY25aNjBOQTNKclB1S1luckFMcGtlUktEM3JPYzR0Zw?oc=5", "source": "허프포스트코리아"},
+        {"title": "월가, 12월 금리 인상 전망…내년 점도표는 1회·2회로 갈려 - 블루밍비트", "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uanhsTE5hdFdjRzU3M3RkS2gxTjFEdGZRUkZjN1ZPdXZMZk9oUEpxV0Zxd2d1aDhQUWN1YmwtNUdUYjlIcTNoakljYm1HQXRr?oc=5", "source": "블루밍비트"},
+        {"title": "트럼프 \"연준 기준금리 인상 시 불쾌할 것\"…FOMC 앞두고 또 압박 - 뉴스1", "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mS0t2SXVqM0c5TDlseVkwRDNuZnlsV0lZaFBBTXpEOGVXT18zdnNtV3lyYm80Vm5DUjdTTmZleEJITmNVUm1fTWdsVGNDcjVkU09DNUlJQy0?oc=5", "source": "뉴스1"},
+        {"title": "\"연준, 30여년만에 가장 약한 고용 속 금리 올리는 셈\" - 연합인포맥스", "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56SWw4dktxMzUwRE9CNnZLOHo0RnZiWWdCTmR6eGJYWGR2T2NlSk04Qjl4NlczTHMyZDlKU3VLTTdEZ2hRdWQ4OGJUV2FSWTMtRlo0dDB4bDVNV1Jzck5leUJZOUJCbmMtODFtX3NvV3TSAXRBVV95cUxQb1ZzaExhWGplRTRTYVdwQW5VbGFjSnI3TGNyeFVDczljeEhQNWpRdldZTWVTYVVqOEs0VmVGZjBDRzZlT1h1YTc1WEZJdjI0TG1GMklmSE9JRExPRktXZ1Vmc1NhdTJmRVFuNXNsTGhKckpOVQ?oc=5", "source": "연합인포맥스"},
+        {"title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" - 연합인포맥스", "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zd2pqU1p3YkZRQ01uN3BOWko1anNmSEFoRnJJWDZVbkNkcmtZTGVJSm1HaHBlRUlqaVY4dTRoR2hfTUpFUkpYMW1JZ0xveF9kY0ZpRUJFVHpOZGhUQ0JBWGUzV29LaURHbzBGbVZ4c0o?oc=5", "source": "연합인포맥스"},
+        {"title": "경제학자 84% \"美연준 이번주 금리 인상\"…증시 불안 가중 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKQlM1ZjQzT1VpY0JOdFI3bnhIRlp1bU5nbG84dUlYWjRhUDZ4ZDdhMlBvSjdCQkp3RlJXMlViSmxJa1duTlhpd1pydTAtQmVKc3g0dUVUM3JVZw?oc=5", "source": "한국경제"}
+      ]
+    },
+    {
+      "title": "한은총재 신현송, \"한국 경제 K자형 양극화 뚜렷...물가 안정 확신까지 긴축\"",
+      "summary": "신현송 한국은행 총재는 반도체 호황에도 한국 경제의 K자형(계층별) 양극화가 뚜렷하다고 진단하며, 물가가 목표치 2%에 수렴한다는 확신이 들 때까지 긴축 기조를 유지하겠다고 밝혔다. 그는 금리 인상에 따른 원화 강세가 오히려 양극화 완화에 도움이 된다고 설명했으며, 내년 추가 금리 인상 가능성도 시사했다. 미국의 금리 인상 움직임과는 별개로 한은이 독자적인 긴축 노선을 이어갈지가 주목된다.",
+      "importance": "상",
+      "articles": [
+        {"title": "\"韓경제 K자형 양극화 극심…물가안정 확신때까지 긴축\" - 매일경제 마켓", "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3Mm1OM3MxQmx0M1F5VGFVQlN0NTBjNS1XeThFVmw0QVpORHQ3VHlxT2dFa1djc214c1Bra0tESVROeW5KSlMyZEVINjdaLU5aMXc?oc=5", "source": "매일경제 마켓"},
+        {"title": "신현송 \"한국 경제, 극명한 K자형…금리 인상 따른 원화 강세가 격차 완화에 도움\" - 경향신문", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pak5BWHhrenZMMnRmYzRQV05Fb0p1V194dlkyc2FNX1dWSWo2dGZnLUpwbGpzcXFPMDR6Y0U0YWFYS00zSy1fZ3BPczlSdE9iUElLYkUxTnA0Zw?oc=5", "source": "경향신문"},
+        {"title": "신현송 'AI 거품론'에 \"실체 있는 발전…2008년 금융위기 때와는 다르다\" - 조선일보", "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmlsRzZRV3c0S21oa3hzNzdmV0hWeVlKRVZqNFM0bGxzaXctVnBoQXBxNHd1RTlFLTVOSUxYYXVPMXZjUEE2ZEU2VEJXUW9xc0RQUjZzcUNLX2t4azk4eGo2bDVjUDRyYmxBQlp5SW1sZkNVYUNodW5GeHJfeldpZXowbW9UMzY2QUdLNUhR?oc=5", "source": "조선일보"},
+        {"title": "신현송 \"한국 경제 K자형 뚜렷\"…\"물가 2% 확신까지 긴축 유지\" - 공감신문", "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sd0NVQ1NHaHBZd2t2Q1ljTlBtZFlmVTd4NTkzVlRQc2tsLVhnWGhTUDlxenBTVl9oQ25KT0FSS3pCcF92SFBmdFBEdVZmSGJkNjRvVVB1LTRUYUlxeVFWVmhjZWR2RWM?oc=5", "source": "공감신문"},
+        {"title": "신현송 한은총재 \"K자형 경제 뚜렷…물가 2% 수렴 확신까지 긴축\" - 조세금융신문", "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYVUVYd2kxNS0xank0RE1jeGI3TS16UnhuUS1SR0ZRaXFNSzdqRmZvWmhwaVdGR1VPQVctb0dVZmtlb3JnY3FUbEdvQ0lONUNjZms0R0h5VzNMNGFMbjFFTVRvZw?oc=5", "source": "조세금융신문"},
+        {"title": "한은총재 \"반도체 호황에도 K자형 경제 뚜렷…긴축 유지\" - 연합뉴스", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uZ3FhRGV5YzRpdmRMRVV6N0lmandqUkE0eURwZXRMeFRMaE1pOURLS1N3eUFYVE1nV2U3MmZJeDNZOHpoUGlKWGJZTmZFVVlleGc2cWU2dUFSWTDSAWBBVV95cUxOS29VZGF4cjlVR0VZM0VSc3Z6MGMyRktZb3VoNlk2Q1ZRX0U2LW5ZMmFnQVR6TjhNcXdQMGRrelM5RFBLVmJMU3ZZUkYyQ05KWXg4MEJqZDFyeFFRTGxJMFY?oc=5", "source": "연합뉴스"},
+        {"title": "신현송 \"네 마리 토끼 같은 방향으로 달려\"…내년 추가 금리 인상 시사 - 서울경제", "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mZUUtV2NmMUN6eVJiNlduRU1kbnl0YmRFUzA4M2RIWFNoN1ZHTkh4WWV3bVJQSFVpS3I3eEFHSDhLWlF3SVU5MmRNUFpVMGd2SlHSAVNBVV95cUxNRzBTTjJNV29YRTNVSG5fMzVTTnJKRVNTdkV3cUpmQ1UxNlNWdVEwVVRLLUJMZXJnb0hYNFU2LVVoTHZqWVktVHh6MS11ZHZuX2tlSQ?oc=5", "source": "서울경제"},
+        {"title": "美 금리 인상 초읽기…한은 독자적 긴축 이어가나 - 아주경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PMjFiSzVVRVVLaXFWMlNjLTVnc2VPWXMydWRvbXhiX09WaVE3QlE5SEJKdkEyajljVHZTUmZ0dWlGNlVzUjBSUFByRHVXYml5M3JOeHZLRTJvUdIBWEFVX3lxTE9xc0c3djB4d05neHdWUzV4aHB2Z1hFUTZBekxDVHpyRlhaeXlvcGpTTjVrSnEzT3BJYnM2V3M4eWR6UmwxcDVxc0ZKdlZYSXVnYzFzZnNjNWQ?oc=5", "source": "아주경제"}
+      ]
+    },
+    {
+      "title": "코스피, 美 반도체 급락 충격 딛고 2% 반등해 5300선 회복",
+      "summary": "코스피는 미국 반도체주 급락과 테슬라·스페이스X 합병 무산 소식에 장 초반 2%대 하락 출발했지만, 기관과 자사주 매수세에 힘입어 반등하며 5300선(5328)을 회복했다. 외국인이 1조원 넘게 순매도했음에도 삼성전자·SK하이닉스의 역대급 자사주 소각 효과와 이차전지주 강세가 지수를 끌어올렸다. 다만 거래대금은 바닥권에 머물러 투자심리가 완전히 회복됐다고 보기는 어렵다는 평가도 나온다.",
+      "importance": "상",
+      "articles": [
+        {"title": "코스피·뉴욕증시 반등.. 삼성전자·SK하이닉스 동반 상승 > 뉴스 - 지데일리", "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwMmxlaTE3aFJfMFVJRlBBQVhGQVNVVXFsLWVyNlVWV0I4cTI2VVh3MEVxZE04RTJSRElPVjNuWkVaR29TNlY2aHVJQTBoaTV3OC1lc193ZFd1YWpuV2NEM1pxVDVqM1V3YVdqSQ?oc=5", "source": "지데일리"},
+        {"title": "코스피, 뉴욕증시 급락 딛고 3거래일 만에 5,300선 회복…지주·이차전지 강세 - 데일리매거진", "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ibXQtczREcXZfS19XME5EUnREbHN5STJ5UmZpN1ZvS1JnWG53MUZiWXY2alVqemlBZHM2YnVCc1FJdW54enhheDZKUDJIYy1zZHBJMV9qV0FOWmUxa2dac1VhUGVpVV85enZmaVJwckVOSTJjNzZjd0FDWQ?oc=5", "source": "데일리매거진"},
+        {"title": "'삼전닉스 진짜 큰일했네' 역대급 자사주 소각, 코스피도 재평가…이젠 다들 함께해야 - 헤럴드경제", "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zNGdPYjU1M0RKSDVXcDFSVXZzQ1RWVlJRbU4xVjFGaDJfRElJdlhTNUJQU3JjODZMZnNUWXN5NnZwa0NBVEFLUU1neEVLdUVCWFlPdEhB?oc=5", "source": "헤럴드경제"},
+        {"title": "코스피 반등세 속 증시 대기자금 92조원대…'빚투'는 관망세 - 데일리스포츠한국", "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DeFBNOWV1all3bjVDV0RjYm01SGV0OEF0RHd6bHBtTkg3UUxqemxuaTlUbWktdFF3OGk5bVdUWF9LeXlnS3VpNW1OTExTVFllaFowZV8tTjNoUGJrY1RvaW5fcV80VjdoeEI3VDU5NHBvT25yRDZDWFlMd9IBf0FVX3lxTFBXbEhobEFLMnBwd0lOdHVrTXh0RWJ3dVRHeU54SE40M2NHazgxQzhKVjRkeGdSYjhqSzhSVzFXZTZQSHZyeEx6MDBpVDdGZnk5T05mMW5EbFlfWk9vaU5XTzU4TEJOZ2lfc0I4X2tMTVVTRkY2TGszM0VQdk1kVEE?oc=5", "source": "데일리스포츠한국"},
+        {"title": "코스피, AI·메모리 한파 뚫었다…3거래일 만에 반등해 5300선 탈환 - 더나은미래", "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTZUlHdDJuR3diYWFQOVBuSzNfNWE4Q2syR1g0RHNPQ1M0d1JxZ3dnelBKWDJPQU9TWXZaazhxSGktNXRvNnN0VkZ6QUV3VnJiMVE?oc=5", "source": "더나은미래"},
+        {"title": "외국인 1조원 매도에도 코스피 5328 마감…반도체·이차전지주 반등 - https://www.theconnectmoney.com/", "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLdTNXYnJlVXhVbFZvSW9nTjI3RVVZQlpIRnZqSHRrNzhvMnhEYnQ2SFRCM0F2Sm1vRmMzNEdzc25HQlBqVE0yYks3WU9DYlBTVDlDS044V0VFU2E4dnBDOQ?oc=5", "source": "https://www.theconnectmoney.com/"},
+        {"title": "코스피 하락세 끊어냈지만…외인 순매도 지속·거래대금 '바닥' - 매일경제 마켓", "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxWEJnNGJ5UGxmeDRsQ3VIc3cxM1o5ZmJFNGxMTjdrQng2YUdSczliVlV5V040LTAtUklnSXk5LWZ2eFEwY2MtSlByWEhYLXE4aXc?oc=5", "source": "매일경제 마켓"},
+        {"title": "\"기관·자사주 폭풍매수\" 코스피, 메모리 가격 우려에도 5300선 회복 - 뉴시스", "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ERHIwUnJia2xMTU9MdENMeTBxdjV5cThuN1ZoME40NlF0MWpMNDRqQm1IYmlPNWZwY0wtcFdkdlBKWUc1MFMyZUtyZEhQQ0JWeW1mTmRhQ1F2R3Y0aGFpVNIBeEFVX3lxTE1ZUlZNVGRfLW10Ri1XMGdEdTY5UXFVV1BiUmJ3Z1NXdXpHZWlpS1JMQnRMa01rSmdWcUxncjQ4TlhvdjgyenVBRlNxVnIzNGh5VzV1VU56eHcyZzF1TXZEeWEyVEtaWG9kZV9JcmpHOFFoc2g5RkhuRA?oc=5", "source": "뉴시스"},
+        {"title": "美증시 충격에도 코스피, 기관 매수에 5200선 낙폭만회 … 삼전닉스 1%↓ - 뉴데일리 경제", "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HdGxnNnlZYXQ5QWpsdEt3SER6X2wyN1NrWXo1bW02OXZXXzFJZlBKLU15SzJ0M3dRSVh3VWthN2N5US03Z0dfdlFxeUNuRE5Ud1lzdjF0Rk5lemJtNURSelRWdVVia3pKeWk3aUJOdWhuNjJmQ0YySmJiUdIBgAFBVV95cUxOaTF5dTNnTC13UkdFV3J3MmdReWxsYXYxQWhrd2ZNSjVnTXAwSXdTZHlEenMxbjZGTndIS1VjQmYzRi01dGk2a2dfYnZ6aVFzb05sRzJfa2dEOTRDQnhOdWl2UlBXcmM2YmI5djRXYVVXeU0zSWVtSENHRlMteGFleg?oc=5", "source": "뉴데일리 경제"},
+        {"title": "[개장시황] 테슬라 합병 무산·번스타인 쇼크에...코스피 2% 하락 출발 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91LUtaV2dzcmRHek9xVUtrUGVVYTZpNUl3ZmNhQ2VmamNmdkhJR2hZaGVLQ3FUNHBjQU1JSGV4NWM2TV9nSmtzRGo5ZnBXR2NTV2M2RmRjcW1MZw?oc=5", "source": "한국경제"}
+      ]
+    },
+    {
+      "title": "원·달러 환율, 2년2개월 최저 찍고 FOMC 경계감에 반등",
+      "summary": "원·달러 환율은 반도체 수출 호조에 따른 달러 공급(\"칩 달러\")으로 장중 1313원대까지 내려가며 2년 2개월 만에 최저치를 기록했으나, 미국 FOMC를 앞둔 경계감과 외국인의 코스피 순매도 영향으로 5.8원 오른 1320.2원에 마감했다. 일부 증권사는 반도체 특수가 이어지면 환율이 1200원대에 조기 진입할 수 있다고 보는 반면, 다른 분석에서는 내년 환율 상단이 1540원까지 오를 수 있다는 정반대 전망도 나와 전망이 크게 엇갈린다.",
+      "importance": "상",
+      "articles": [
+        {"title": "환율 1320.2원… 2년 2개월 만에 최저 찍고 반등 - 세계일보", "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15SHJiLXhOR2xsaWVLVEZQbUVWSkhyQ3F3ejBXWVlUUUplTUdrbXJyWXlmRjdoSlFMdzdfMHMzVHI3dHJneGd5ak9wanhfNnJiMWFtNzY2SlfSAVRBVV95cUxQbnQtcV82N2NObE5TRENYMkl5ZmhjUzM3QmgycEM3UW9qTl9sTElzQUp0akJfNTBXQWFlTmRpYTdaSEVLV0R4ZkhHSnBuLUloQ3VGcHc?oc=5", "source": "세계일보"},
+        {"title": "'1200원대' 환율 다시 볼 수 있을까···반도체 덕에 강해진 원화 - 경향신문", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWUjJlb2xCZVZBc1JTMWVVeEVtZFFVMW9zMUEwQXhJREpLaU50b1BwSm5kQWwycXoxSXhSQjdHM1RxV3FoUmpZTlFZa0RBQTJUaFdwQmREOEg4QQ?oc=5", "source": "경향신문"},
+        {"title": "환차손에 우는 서학개미들···반도체 달러 공급에 '원화 초강세' - 시사저널e", "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQbldQOXpqRXg2b0V2cXZZVjdhUTdxVXlvMFZnY0RxQ1BzZFItWGpla0lEZExDX1p3UGViYUZHYThuVHRNQ2c3eGdQTGJFZlpUalpmcTZQOVdYMG1TSjllM2pBX2ZIVFV2RnhOTDdZWFZQd9IBdkFVX3lxTE9UMW4yQ05MbnB6bTdHaFVINjdzMFd2Z1dCeUlNNHdITHJRbkRwMG1EMDZmdEdfSjJQVUJOVTRHcnZyb3VlYWt5LTNRZWJwYWozQnBmUFJoZjg0MENVSjNvelZXRG5VMEd3R2RVekZXSDRKX1M2N1E?oc=5", "source": "시사저널e"},
+        {"title": "연말 반도체 달러 풀리고 엔화 반등도…내년 초 환율 1200원대 진입? - 자유일보", "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xUVVDWjNJWTgtNjFualBQa2Q1c0FJdkpUcmRZTy1yMy15eS1yazNPRnJjU3dEM0tjOS1RRjloamlySVU5Vjk3ZTg2MmcwWHU4TnFCNUp5NTY4X0J4anRmWGtOYTBwRlVzTUNv0gFvQVVfeXFMUHlRYjFmOEp4aXRfWXZLV1I4LTQ2UkhITzRBNVVMdUZ2LUZMaXVZdUh6U183YmZzLV9wOE1CSmpoN2NlOE5IdmpfMXZ1dHNWbDVKNUJpeERSSWJ2OUxudGhOd2FTWVR2YTJzeVlZU2lR?oc=5", "source": "자유일보"},
+        {"title": "외인 코스피 1조 순매도에…달러·원 환율 1320.2원 마감(종합) - 뉴스1", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lVFVya0xnVzEtUXJYTXczQjFac2ZqZWZHeDZVMmxCR2FlODgxMWVOUFhqTjM2RmNGX3ZwWkRSai1PRzYtUV9aYzZoZTRkY01hNGV3cFRzT1REbzQ?oc=5", "source": "뉴스1"},
+        {"title": "반도체가 끌어내린 환율…원화값 2년여 만에 최고 - 더퍼블릭", "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KYTBsVXZLVndEUjZRY3doUXpwOEtWLTBwUUMzQnlDc2tQNXAwWkxtYWhXODI2djdlN1kzdlhTN1U3ZTJQVUUzWExpclZOdGNlelFKMFdsc0s2aHVLcUtsSzhSZzI4aXRfV0hj0gFvQVVfeXFMUFI1YTlzZWJodGRQYnc0alFfejh2d3Q1aFpEVnBfVXRXYmdHQ0F6SW5qb0V0SVVvVkZ1WE9taHRMdGJQWmVjVVFXQ1BibGJacklidW8welNTdE5jWnRYaWROaVp2b183SERuclU1Y0lZ?oc=5", "source": "더퍼블릭"},
+        {"title": "2년 2개월 만에 가장 낮아진 원·달러 환율 - 뉴스1", "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56UVZUcXl0UnU4TU1Pb0dRU2NaUTMyV0JHbXdfRWtsbFlyMEZIM3hIakc5eE1ENGdxcTBBYjU2WG9GakVfWWI5V2pjTQ?oc=5", "source": "뉴스1"},
+        {"title": "환율 1200원대 진입 가시권…'칩 달러'가 원화 강세 견인-iM - 인포스탁데일리", "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MekNpandhTHprNV9TZGhnS1k0VzRJVVhjRllSQ3ZCTVlJT2R1dHRNVGxxSk5POG1wSlNfeWw4dW9hTjQtdEV3THV5NDhGbEwyd2FUbUZ4ZzlTamxkODIzRk1UejlWRW1vaUJkUVE1YTVNYm5NQkE?oc=5", "source": "인포스탁데일리"},
+        {"title": "iM證 \"반도체가 원화 강세 이끈다…원·달러 환율 1200원대 조기 진입\" - Chosunbiz", "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOE5iVDByRXRBWUtfUGVVamJVd3ZnbkVsT0hvaElLUGRBSTFZVjFKYW52ZnhLRmJab1c4M25MY1k3OXA1ejVyWTlzMnpjU1VIUkhKUWtVY041MUdSY25tQjFFQTRpYmdPaGR6dzMxbDQwWE5aLXQwb0czSnRIel9yak9VN3FCTXlZ0gGcAUFVX3lxTFBWSGlpT2VfVDlyQmRWV0ZnOFZPVWMyQTlxZUJYaHU3N2oxYzQtQVRLdmsta2hFcm5lbXlIVkF6cURzazRyeHJObGJsY3BrUUFlRVZmOXlnMDktN3lCWldGNGlma2o2cHRoYjQ4VFdHZnFqR0FXOExDSGxUOEEzdnBhQkRpOTlBUUhPbmJ1Rk5RTzlVdVV5dUU0QnZHNw?oc=5", "source": "Chosunbiz"},
+        {"title": "내년 원·달러 환율 상단 1,540원을 바라보는 이유 - 연합인포맥스", "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pSXZDSUxSRkg5YUdZY2dNYWNQQjAwOG56WkVtUnYtX1ZOVC1Tano0NDk5b2dLSkRxUUFXd3FCd2lOZlZhcGlqS2ZlaWFnMUhIaWwzZk5VN1p4TGM2S1g4bGhuX0dqakpaQy1kUFRsa2fSAXRBVV95cUxORFd0RWYxeDBMRjduZ1lQcUo0cUEzM1NhUUIyeXhWN0JtckJDdjh0eURCaE5NQmYxZFZZb0pwVDdKQkRZLUtBc3hTNGw5T1hJMU9yN3VWTHNIdWRzYW1Dand5QUowX1lJZUl4bVhwa2UyYVVmOA?oc=5", "source": "연합인포맥스"}
+      ]
+    },
+    {
+      "title": "현대카드 해킹으로 가맹점주 80만명 정보 유출",
+      "summary": "현대카드가 해킹을 당해 가맹점주 약 80만명의 개인·사업자 정보가 유출된 것으로 확인됐다. 금융권 고객 정보 유출 사고로 파장이 예상되며, 추가 피해 여부와 당국의 조사 결과가 주목된다.",
+      "importance": "상",
+      "articles": [
+        {"title": "[속보] 현대카드 해킹으로 가맹점주 80만명 정보 유출 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NOTl2aDBoVlVyWjhIMkszUGl5RV9ENFRkTnc3Q3RyS2RDV3lNWi1zVS1wU3dEeURPQ3hYWEl6RWE1bEFxUWxoX2JyQW83dlp6eXQwNlN2WEhHUQ?oc=5", "source": "한국경제"}
+      ]
+    },
+    {
+      "title": "서울 집값, 94주 상승 멈춰…내년 전망도 극단적으로 엇갈려",
+      "summary": "서울 아파트값이 94주 만에 상승세를 멈췄고, 압구정 등 일부 단지에서는 신고가 대비 수억원 하락한 거래가 나오는 등 지역별 양극화가 심해지고 있다. 일각에서는 내년 15억원대 아파트가 7억원까지 떨어질 수 있다는 '파멸적 하락' 전망을 내놓는가 하면, 서울 대신 경기도가 주도권을 쥘 것이라는 분석도 나와 전망이 크게 엇갈린다. 중개업소들은 거래 급감으로 폐업하거나 다른 업종으로 전환하는 사례가 늘고 있다고 전했다.",
+      "importance": "상",
+      "articles": [
+        {"title": "서울 집값 주춤하는 사이…경기도가 주도권 잡을까 [심형석의 부동산정석] - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DcFVpdFdyYVNVWEdaMmJSWTdkbnZCcTFjb0lBdHl3NFZXdFdqcFNMU0Q5VnhTb09PN3I4WExQdW5NbWpsMi1IakJsNzRGbU50ZGpKOWJVc3hLdw?oc=5", "source": "한국경제"},
+        {"title": "내년 집값 '파멸적 하락' 전망…15억 아파트 7억까지 떨어질 수도 - 뉴시스", "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UUXRlXy1PT05uQTY4VHNYeXQ5Rl9UaU1lbHhkSVpkOW8tNy0yUGZsSms4b1AzLWV1VDJjNTc2aWVaWFpoWnpPa1Q5Ty1MNXVTVGJOVGZkV0xqa05HY3czc9IBeEFVX3lxTE1CWGJ4Rms4cUpjOU5fSDhQek5FRTg3a3ZXQjUxdjFSTlFpeWxNRnJJSDR3YXVXNHVNN19qSG54UkNMQ3hiNllsN21ISlY5WUU4OUl1d0hmRlF2QktxNDVKUFJMVkVMWGctQlYzbTY4U1BzTFdmWS1WYg?oc=5", "source": "뉴시스"},
+        {"title": "압구정 18억 '뚝' 남산타운 19억 신고가…94주 상승 멈춘 서울 집값 [손품브리핑] - 매일경제", "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4NVpYdmZIMzVkQ01xcDZmeVRYelduaGVhak5jVVZQb0lUQll2VDBqT0RTQjUyYV83TFRzSC03ZWZUTmIzWXQzTkh0WnlRNUd0V3MyTThvSms?oc=5", "source": "매일경제"},
+        {"title": "중개업소 접고 피자집 열었다…\"이렇게 힘든 적은 처음\" 비명 [시장톡] - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UNGVPdks0d1RCT2lreW1CUEZRUmhDZ0NfU1lXZGJkR21xMGU4Sjk0VW5ydm9SVmFtUFpGMXRKUWhkMHhmZ0xzMG1TUmZVY0lrSUdIWklwWnktQQ?oc=5", "source": "한국경제"}
+      ]
+    },
+    {
+      "title": "테슬라·스페이스X 합병 무산…테슬라 급락에 나스닥도 흔들",
+      "summary": "테슬라와 스페이스X의 합병이 무산되며 테슬라 주가가 10% 안팎 폭락했고, 나스닥 지수도 1.49% 하락했다. 월가 일부에서는 테슬라 주가가 추가로 떨어지면 합병이 재추진될 가능성이 있다고 보고 있으며, 이번 충격은 LG에너지솔루션·삼성SDI 등 국내 배터리주에도 부담으로 작용했다.",
+      "importance": "중",
+      "articles": [
+        {"title": "테슬라 주가 더 떨어지면…스페이스X와 합병 가능성 커진다? - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jM01XdkxBa2NVbFdyV1RreUNrMEs3cloxM3ZxR0ZwODhYZE1RbFZPVjNxc2NET0JVQzJSQVRheE1TaEdrZlZqNXc3V3NFdWtXU3NySEdhTXAxZw?oc=5", "source": "한국경제"},
+        {"title": "테슬라·스페이스X 합병 무산에도 월가 \"재추진 가능\" [월가 업&다운] - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fRk9HT2Z5QXZNRlpHTm9ESUpKdjJhNnNxSktXVkxSeDV5ZGp0cDV3U2o2dGN1YS1Lbkh4dTFtZUszU0RfQVQtTEw3bkxzOHNxbXk4eGtXWXVldw?oc=5", "source": "한국경제"},
+        {"title": "테슬라·스페이스X 합병 무산, 세계 증시에도 영향 - 이코노미스트", "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12S2otWk91RVh6UHlBalZLOFVlNFJVRnRRRzN6dHU3T1FqU3NaRndvMUthVmlZOVpPTWl3UzZnc1FFM1JKYmRTQUZZeHA0cmppM0l2LTVqdHV5V2JLX3ZvclNR?oc=5", "source": "이코노미스트"},
+        {"title": "테슬라 10% 폭락에 합병 무산까지…LG에너지솔루션·삼성SDI도 부담 - 핀포인트뉴스", "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nMS1aZDdrMGlJVnplcTBTOGd2UDQyMkN3NkYyMmZqbmo2LVdjaVpkc3hnSGJ4a0VtTHJpQkZQLUZUcHB5bm5TckFlVm9wT1RCUUJRYzNCMUg1bW1hVWdMZFBsX2lDNURvVm9ZbGdNN3NXZWPSAXdBVV95cUxOakVNMzd3U3hGOTRXNDRwd1RNWERlWFotM3piT2RhVmlRaXgydTlnYlhBRXJPOGt3WlYyUUlPREh4bW5CcWt2UUJ6ckRrRlk2blBXcGV0ejFtYTA0a0JMOEpSS2pyVHhIbUo0SjBhOG1fRFZaLXg1bw?oc=5", "source": "핀포인트뉴스"},
+        {"title": "스페이스X·테슬라 합병 무산…나스닥 1.49%↓ [뉴욕증시 브리핑] - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pT3h6V1hBMUdfMFBiak9hUVJnZDhmUXo1T2hKdTlyS2h3N2pPNG5FU2EyenlvN3l3ajhMREljTXAyX3BLdVJKa3hfcC1SbkprTFJCQklVTjVTUQ?oc=5", "source": "한국경제"}
+      ]
+    },
+    {
+      "title": "월가, 내년 코스피 전망 큰 폭 하향…국내는 상대적으로 낙관",
+      "summary": "JP모건이 내년 코스피 목표치를 기존 1만2500에서 7200으로 대폭 낮추는 등 월가가 국내 증시와 삼성전자·SK하이닉스 목표가를 최대 40% 가까이 하향 조정했다. 반면 국내 다올투자증권은 내년 코스피를 4710~6850 범위의 '상저하고' 흐름으로 제시했고, 개인 투자자 설문에서는 연말 코스피를 5480선으로 보는 등 월가보다 상대적으로 낙관적인 전망이 공존한다.",
+      "importance": "중",
+      "articles": [
+        {"title": "'1만2500' 장밋빛 접은 JP모건…내년 코스피 눈높이는 칠천피 [투자360] - 헤럴드경제", "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE01UUhjeDRpb3VZd3liaHVxTXZLUU9kRE81UXo1bEVUTFI1UWZqelBXRmxjZkpmcmxpZ2RSTjJFcV9PTFg1a2hnT2kzelRLR1lvQ3NNSTVB?oc=5", "source": "헤럴드경제"},
+        {"title": "JP모건 \"내년 코스피 전망 12,500→7,200 하향…변동성 부담\" - 연합뉴스", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52RHZJOE5zQjctZ08yNHV5SUV5dnFXVFhlN19TT1JlZ3o4ek81VDZheUQ3bW9yVXk4MmRoSDNNRTJ1XzVSMThzdWV4VFRWc2RqQmlFNlRZX1FfTFHSAWBBVV95cUxQR1hnbUJGX0VEX1pXUmYtazNBMk5HU0tuX0dZR0g3TUNKNmdnUkp2TXdHcks1OTBfbUpGMGtzY185U3RCYW5Dekl2WGFGU2pua3laenNQZ3M2TWkyeHNSc2Q?oc=5", "source": "연합뉴스"},
+        {"title": "\"폭락에도 사라더니\"…월가, 코스피·삼전닉스 목표치 40% '싹둑' [머니+] - 에너지경제신문", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuWmdaLXU3SEZ0LXdNajVpMC0yM0psam4tVGpmS090SEZqYVJKRS14bGVpV2VlcW5IZ1JNcl9IMU56RERTWXRDa0o0ZmFncF83MG1vTUNGbkN4d3M?oc=5", "source": "에너지경제신문"},
+        {"title": "\"만스피는커녕 8000도 못 간다니\"…내년 코스피 전망에 '술렁' - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HcEhoV2p2RGdiYXdaQTJIWVNwQ2NLS1oxb1VJU09ua3FvSk9kWDRpUUNCNExQZDZCdUp3d25kVjhaekhPMndkYk9OYm81WDd4M0Z0RnVyWlZHdw?oc=5", "source": "한국경제"},
+        {"title": "\"반도체만으론 어렵다\"…다올투자증권, 내년 코스피 상단 6850 제시 - 디지털데일리", "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CWHJLSjQ2ck11XzFsWUp0RmVoNW5rSGgwWURpbXZpR3lrQlBtREZHSGJ6OU9TRENsRmlNSlgyV1JtNmoyQi11c0RoanpSMG1OUXJOWHFHT1gwQ1NNbEVOUHpna2I?oc=5", "source": "디지털데일리"},
+        {"title": "개미 4명 중 3명 \"내년에도 코스피\"…연말 예측치 '5480' - 마켓인", "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB2aWNtRm5IWDVuaFZtMG5EYmptNFc1UEEtVEh1MmZ4a0tkOG5xSndueUxhYjFxV014QjJ3MXJuRzNpSTZmWlpLTFNESlk0RUstUWVYR2pabENNVUlLcDBjY2V0eE1vVUFiZnhhWV8zMFFHU0U?oc=5", "source": "마켓인"}
+      ]
+    },
+    {
+      "title": "이재명 대통령, \"물가·부동산·자본시장 안정과 내수 활성화\" 당부",
+      "summary": "이재명 대통령은 물가·부동산·자본시장 안정에 힘쓰고 내수를 활성화해야 한다고 강조했다. 아울러 벤처투자 생태계 활성화를 위해 투자가 실패해도 담당자에게 책임을 묻지 말아야 한다고도 언급했다.",
+      "importance": "중",
+      "articles": [
+        {"title": "이재명 대통령 \"벤처투자, 실패해도 문책 말아야\" - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SWjBVRVJmX3IyTzhwX1hWSllwYUVzU3pTTDYzWU90aVp1a1EzTmUwVGE0eUpkTlVBeGdnNWM0N0UxSkVoQlRkeE9uTU5tRG9QeUItSmV5YW9HZw?oc=5", "source": "한국경제"},
+        {"title": "李대통령 \"모두의 성장 시대 만들어야\"…물가·부동산·자본시장 안정 주문 - 뉴스핌", "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SOXpfS01fOVJidlBqbXYxeFVBWjJoWlptX2Jpb2RQLS1RRW0yekxWY1UzeENIS2lBbVYzNjlZSzJWQUc3RXpuT3doSVdjQVNDeko1NjB0RzYxeFpL?oc=5", "source": "뉴스핌"},
+        {"title": "[속보]李대통령 \"물가·부동산·자본시장 안정 힘쓰고 내수 활성화\" - 파이낸셜뉴스", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUWEw0V3ZlRTZiQk5sZExyVkF4cVNCQnNqN2pXZW5aX0taX2lxRkE5NWJmRnk5M29neE81N3NjajhwczNwWHlWQ3VBdzN5U2ViS000bEJ6WVhZQQ?oc=5", "source": "파이낸셜뉴스"}
+      ]
+    },
+    {
+      "title": "OECD 가입 30년, 한국 경제·혁신 역량 순위 17위→7위로 역대 최대 상승",
+      "summary": "한국의 OECD 내 경제·혁신 역량 순위가 가입 30년 만에 17위에서 공동 7위로 뛰어올라 역대 최대 상승폭을 기록했다. 소득 수준은 가입 당시보다 2.6배 늘었지만, 출산율은 반토막 나는 등 성장의 이면도 함께 지적된다.",
+      "importance": "하",
+      "articles": [
+        {"title": "한국 경제·혁신 역량 OECD 7위까지 올라 - 부산일보", "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zUy1JY1dmbWhUTTNHQktrZDg3VG5icDV4V1pKa3NNWVEwMDZBSWZJdjVLMkVZMXEtb3lMOTBWTVIzTm1sWjV2LTNpN1NwMk9FN1cwY3ltMVdNN3liOTJZLWVIdFhhUl96ZzE3dWZEeGgwMVFk?oc=5", "source": "부산일보"},
+        {"title": "OECD 가입 30년 한국 경제·혁신 역량 17위서 7위로…상승폭 최대 - 전남일보|진일보", "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MNExEU2xKNDFUWDlaSy1KZE1EdlF5YUNVeDFuWVlVVnBqM1pRaG1MZGJ5QmJYMmhqY2JNQjQtVGtjeVZ3TktBV0hUdGNZT29zNWdLb05od2F1YVh4R2NQam5JcGt3eGZFSGNYZjk2UQ?oc=5", "source": "전남일보|진일보"},
+        {"title": "\"OECD 30년 한국, 경제·혁신 역량 17위→7위…상승폭 최대\" - 연합뉴스", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJNElNTFBoZzBBcU9OY0JEZ2JxbG5PSmdDLVlkXzVuX2hsLTBOS1U0QXJMQk11alg4X01NWkp3SW5BVXR4eEExUU5sYi1MaTQ3c3NBNURQZ04yLTTSAWBBVV95cUxPdDdOTW5fZng0TTM5MzZPLUdjOUxOYk84aTdJeFNhQm5DN1JaQmhuRnJmdFhkU29FeUF3TDlsS09mM2FmajhJdm1BdS1zZkd3MHozM3psdXVhR09vVkF4ZXo?oc=5", "source": "연합뉴스"},
+        {"title": "'OECD 가입 30년' 한국, 경제·혁신 역량 공동 7위…OECD 내 최대 상승 - 동아일보", "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaTzdTMm5zTC1mUWt1NjZwLVhhWEcyc0FDc1FrdndNeEFOV2p1LWJYdDhKMkp5VGVPdXQwU1BGQmwyRFVhalAtc050VDBBRS1MaTF2bm5fMW5vaXZXa2lIdUlOWDFHd9IBZkFVX3lxTFBaTzdTMm5zTC1mUWt1NjZwLVhhWEcyc0FDc1FrdndNeEFOV2p1LWJYdDhKMkp5VGVPdXQwU1BGQmwyRFVhalAtc050VDBBRS1MaTF2bm5fMW5vaXZXa2lIdUlOWDFHdw?oc=5", "source": "동아일보"}
+      ]
+    }
+  ]
+}
