@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-16",
+  "topics": [
+    {
+      "title": "코스피 2.36% 급락, 5000선 턱걸이 방어",
+      "summary": "12월 15일 코스피는 미국 AI 투자 불안과 기술주 급락 여파로 장중 4900선까지 밀렸다가 2.36% 하락한 5000선대로 가까스로 마감했다. 외국인이 2.8조~3조원 규모를 순매도했고, 삼성전자·SK하이닉스 등 반도체 대형주와 은행주(신한·하나 7~8%대 급락)가 동반 약세를 보였다. 골드만삭스는 미국 경기침체 확률을 20%로 높이고 성장률 전망을 하향했으며, 일각에서는 장단기 금리차 축소를 경기침체 신호로 해석했다. 다만 맥쿼리는 \"5000선은 매력적인 진입 구간\"이라며 내년 코스피 1만선 가능성을 제시해 전망이 엇갈렸다.",
+      "importance": "상",
+      "articles": [
+        {"title": "美기술주 한파에 亞 증시 동반 하락…코스피 2.36% 급락, 동남아·인도도 약세 - 글로벌금융신문", "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zazV6aUstYU1OZlFnajdiM2U0V25xN3VQTnNvc1NDdENkSVZUZnM2MnhrbW1jRHdUeGFhMkxNYWhITjVCUnZyU0J1dFYtenlQdkNYdEwwLUV4M2c4b1R0akplSlk?oc=5", "source": "글로벌금융신문"},
+        {"title": "[증시-마감] 코스피 2.36% 하락…막판 뒷심에 5,000선은 지켰다 - 연합인포맥스", "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rTjRiYWljUVZnd1NQdkNtWnJWMks2Z2dyT184bVNVenBKMDB0N0hGN0JEeXFqcDl1S3B1SGZPeW5ISVpvSTFrSjU5dkNJbC1TeWt5bTFyMjhteEM3LTZJeThmdmhjYkdIMzdySnoybXg?oc=5", "source": "연합인포맥스"},
+        {"title": "코스피, 5000선 ‘턱걸이’ 마감...삼성전자 2%, SK하이닉스 3% 하락 - 조선일보", "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN1pPQ1AzSEpPWkhrRGF3QWh5YkY4OE9VdkVTY3duUDJMbExKYlJrOUNldzgtMzRMRmh2OUJwc1FTTGl3amNXLUk2TloxbTItMXNIaTQ4bnRwOWNuakVCLVpKMnZkVEtBUnFZVm90SXM2dTFfX3BYMHRFdzd5VFVjdg?oc=5", "source": "조선일보"},
+        {"title": "李대통령 '증시 저렴' 발언 후 외인 4조 팔아…코스피 2% 하락 마감 [시황] - 데일리안", "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbC05SllJdG95MlZrdzllQWFrZVhpM3NvQkgwU3VYNzM1RVJlUllsdU9xcnVSNGloTmo2Q0JyRy16OFNJVHp4MjA2ZGpMWWpMSzRyRmVDUjJzQ1VyTlpiUE5idDNPMGlwZEhSWE1RUkpPRS1JbGRIbUQ5eEN1NjcxREJHUHlyaW9jTE9PLXdzMkQzZ0xRUHpFQVFFZHNRR21LX0Q5Q3dmalc3ZlhIcjFyNkhuM2p6X0lMMi1helRoS3lzMjRhWFlMeThwYkpuMk8wcldkd0NrRzgxTU9PcDV5Ym5HVWxRaFpMM3FUaWUzdWFqcGZTWVZpOEVjVm1PY2ZQc0NN?oc=5", "source": "데일리안"},
+        {"title": "증시 버팀목 사라진다…코스피 수급 비상 - 헤럴드경제", "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zd2FNTzlwb0t3SjdNS2xVX3RkMTZpb3piTGgySXprdWZwa2d3OVRCZnd5X2EzakdJNUk2a0hSWXk5eUE3STFkRno2cDJKMzFBZzV6ZzJn?oc=5", "source": "헤럴드경제"},
+        {"title": "“역사적 경기침체 시그널”…장단기 금리차 축소에 은행주 8% 급락 [이런국장 저런주식] - 서울경제", "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yLVZnY2c5bnl6WV95VGV6d09NVFp3NEpYX3l2OV9TMkxSeXMyRVF0b05ZbUh5N3k2VDQzSnlXOGk3TXNYZ1NLbXpUaTl1eVVCT2fSAVNBVV95cUxNMkluZ2lad2Z2NUhzNFBzOF9qMUtfT1BKNDY5NkxWN2lrRllNb1JNbFhGaHJGMnFWMUNoUlpiTFBLd0t1R09XOUVJUDM1MDU5eTNkNA?oc=5", "source": "서울경제"},
+        {"title": "금리 올렸는데 은행주 사흘째 급락, 왜?···신한·하나 7%대↓ - 서울파이낸스", "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFByYUdYNloyUGZ3RXNBalVCalNxU283aEJQVmZtNE5ZV0ZDYVpKQWhjQnZVVkI5Q3dkUmoxT0ZLaVpwb1dJZ091c2o4Y2RZYkpCTEpkMWlJMlpfbndhd2tpdWJ5NWlJYjFPSGc?oc=5", "source": "서울파이낸스"},
+        {"title": "골드만삭스 \"미국 침체 확률 20%\"…성장률 전망도 하향 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MUkNSa2d0Wk5USENvMkF4WGF6NThCekIxaTU4aHJMZS1MQTIwWlpTYkItZ3dsMy1lakd6Y3lvbVl4YWdmSUdIZ2xwRHl2WERwRnI0MDQ2ZWZFZw?oc=5", "source": "한국경제"},
+        {"title": "\"5000선은 매력적인 진입 시점\"…맥쿼리, 내년 코스피 5000~1만 전망 - 디지털데일리", "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8ta1FmZkN1dWhfQk0xRl94VGxqcnB0aVlKY3VDTnJMWGoyWTFxTnVKVFpReGZfNFAwZUFWNzRyN3JJLWZKc2JFN2h2X3A2X21yMHVaY19yTW55NkVSUktoUmRETDc?oc=5", "source": "디지털데일리"},
+        {"title": "돈 몰린 韓 최대 ETF의 역설…분배금이 코스피 흔들었나 - 머니투데이", "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pN1VxUk5TSnFHX21aX0hRLW5nZzNWaVphQWxHRlhCNGluVExqYUxFeVFIS2ZZZDF3S3gzbnhBOUF4Q09DLVNiNnNNc2RMS1REMVdmX2QxQW9TR1hzYXV1T3F6T1M5blBU0gFuQVVfeXFMTWFLRnZRVUlaRkhHMjZKdy1YbHNBSzdvSzRCZTZmeUhYbmtYTk1IY3d0NUh0d3lKd3pTUm5VcU9KcHVPNDJ4NHBfOERqeG1sYzFZU1RjN3lVSTRwZVFCeGUyZkQ4WEE3MjBEWjhzLUE?oc=5", "source": "머니투데이"},
+        {"title": "코스피 어쩌나…하이닉스 자사주 20조 실탄 소진 임박 - 이데일리", "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaTJValFLbnp1M2JqNWtiQW9CMGtUMHdkbHhBVnRDc1Z6ZnlLcm55YnAyd19CR1pGVmIxY195VHZ6TVNxSnZ3blY2aTBwbmx6SHZLWnA0emxRUTRoaFdYTmU2dTlnVUxuR25RaGRyQU83NWZQRkZtekliUGJQM3FrQg?oc=5", "source": "이데일리"},
+        {"title": "AI서 시작된 매도세, 증시 전반으로...코스피 '침체 공포' - 파이낸셜뉴스", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BQkxleFd0U3RZYkhNYkFTaEtNcEl6LTZiSmJ3X29La2Z3Ql9RSnRTOGpJR3FrMlVMTC13bWdBLTJmN1k3OEg5ZW1zb3lCTVN6aHpTUWs4Z0trQQ?oc=5", "source": "파이낸셜뉴스"}
+      ]
+    },
+    {
+      "title": "원/달러 환율 22원 급등, 1344원대 마감",
+      "summary": "15일 원/달러 환율은 미국 증시 하락과 달러 강세, 외국인 주식 순매도(2.8조원)가 겹치며 전일 대비 22.1원 급등한 1344.4원에 마감했다. 이는 11거래일 만의 1340원대 재진입이다. 연합인포맥스는 외국인의 역대급 달러선물 매수·숏커버가 환율 급등을 부채질했다고 분석했으며, 환율 상승 여파로 한세실업 등 일부 수출기업은 환차손으로 수익성이 악화됐다.",
+      "importance": "상",
+      "articles": [
+        {"title": "강달러·외인 2.8조 '팔자'에 원화 휘청…환율 하루 새 22원 급등 - 뉴시스", "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBELXhaX29FcWYwVXlnNFJfSFcyTDliSm5aX1RWcTNpR181SjNURDFZa2JTLWt6T3JpWmlhcEJSTk5oZmZxbk1KelRMMzh6SERZR09aVjVoMVZ1dzl2M09CcdIBeEFVX3lxTE9SbVR1MzVwZXAtdEtJaThnN0NXbXRMQjBJNUZfWWF3VzlxTHJNYW0zeTdoVEpwUG9UM3ZfUHU5ZnlacERZOC1fZmMwYWtfZmh3eUs2c1JjTFhONUhQZVFMWDJLaUFmRW9zVFpkUzhXb1lTdGVVSTZWUA?oc=5", "source": "뉴시스"},
+        {"title": "[외환-마감] 外人 역대급 달러선물 매수·숏커버…1,340원대로 급등 - 연합인포맥스", "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmc2NXY3QwRl9KWk9oaktDYnJxNUg5YURhT2tfZzBLNVdRdXR2WmZvc1FWZTU1Z2JrWjgtbm1ZVHdRX29qUVVOUXd6MWJtVHVMdi05ZjVmUTFjUFBrVTlQLVNPUzhzNTJDSGxGMkNheG4?oc=5", "source": "연합인포맥스"},
+        {"title": "\"AI·반도체 투심 악화\" 환율 22원 급등…1344원 위로(상보) - 아시아경제", "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTcUFTS1I2MWlBc05GeEdCUnNxa0JuWlhlamxmWGNSekpWbXJoVGZZN29fdFJMcF9ONGhVdjFtamVKRG5tZTlWd3pXRGpyZzNqbFFxZFdCTUFQaWhTTlM0MA?oc=5", "source": "아시아경제"},
+        {"title": "달러·원 환율 1344.4원 마감…강달러·외인 이탈에 22.1원↑(종합) - 뉴스1", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxUC0wNGd6ZGpCOVJsay1EUFgtM1NScGhsOThUYkxSazZqWnRneGtNQmFkOExBc0JrdnlXWkVaSGJHM05ZRnk0SFlhV25CUzgzYUg5d19VMVIxVHM?oc=5", "source": "뉴스1"},
+        {"title": "EWY 분배금에 네고 실종…원·달러 환율 22원 급등 [김혜란의 FX] - 미주한국일보", "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lR3IyRk5RVW0wTFJYMy14NDRObXZoSkRxUFhVZmlrNVF1aExub2NqcDVxeWxxU2NrUmw2NHBjOHVvNFJfbE1ZdzhfQVJDaHpPTHZaQTNn?oc=5", "source": "미주한국일보"},
+        {"title": "한세실업, 수익성 급감…환율에 지분법손실까지 '이중고' - 톱데일리", "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMWllGWGF4NEttb0dlRFJZRU5BZVhSQXFyMGZCQkRSUDMtRVhXa0cxNkVKai05MWxqa1JNSXdWQzFrOFdCeDF0eUtTWnR0VW5R?oc=5", "source": "톱데일리"},
+        {"title": "11월 수출물가 1.5% ↓…“환율 상승에도 국제유가 하락 영향” - KBS 뉴스", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MUzJBOU5Wcmxubl9sUWNjcURtNE9fSnNORm1CWlVzWUwtOHFFMUVGVDBUSmgxQXYyMTgwZWY5R0hnTk5IazhCZVg4QTg3d1JVVjlVSTRVNG9tMXc?oc=5", "source": "KBS 뉴스"}
+      ]
+    },
+    {
+      "title": "한국은행 기준금리 인상 후폭풍, 금통위 내부 이견",
+      "summary": "한국은행 금융통화위원회는 11월 기준금리를 3.25%로 인상(5대2)했으나 내부적으로 \"내수 부진을 고려해 동결해야 한다\"는 소수의견과 \"속도 조절\" 의견이 엇갈렸다. 신현송 총재는 물가 복합충격에 대한 선제 대응을 강조하며 추가 인상(3.75%) 가능성도 열어뒀다. 금리 인상에도 코픽스가 3.74%로 오르며 변동형 주담대 금리는 더 오르는 반면, 은행권 예대금리차는 오히려 줄어드는 등 혼란이 이어졌고, 국내 1000대 기업 중 34%는 \"외부 자금 수혈 없인 버티기 힘들다\"고 답했다. 미국·일본·유럽 등 주요국도 추가 긴축 기조를 보이며 '글로벌 재긴축 도미노' 우려가 커지고 있다.",
+      "importance": "상",
+      "articles": [
+        {"title": "엇갈린 금통위 의견…\"금융여건 이미 제약\" vs \"상황 따라 인상 재가속해야\"(종합) - 연합인포맥스", "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TRGNocWxDbU1IdFBhQ01LRDdUcnRjR1V3SkhManltWEFObWh0LV95T081OHhlOURtSHMwcC13TzFaZ09zeE5XaVRwd001TTZ1cEFlSDBlNkZuWkpmaVBnRndlSko5bVJObkZiRzZTVXk?oc=5", "source": "연합인포맥스"},
+        {"title": "'물가 복합충격' 경계한 신현송 \"선제 대응\"…기준금리 3.75%도 시야에 - 뉴스1", "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoN0dwUUtQNV9SckVrcW9UeDFqbm1jdVZrOEE0R0JveHNGem9ic3FNanBfX05Uak1LZXYtdlUyVXZrMkpxRFNBcXFqSWIzZUZzOFg4Rw?oc=5", "source": "뉴스1"},
+        {"title": "5대2로 금리 인상한 금통위…동결 주장 위원도 \"인상 방향 유지해야\" - 뉴스1", "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yVG9xX2hLZXBSdjVkV2dQVDdWVzhTVHFBcVE5VkgxV1hOQWR6cDdjaXVXbk93ZVkycUJXUU5lQ1pvTlVFbjZkdWZxc0tTaWdlYi1IQg?oc=5", "source": "뉴스1"},
+        {"title": "금통위원 2명 \"불확실성·내수 부진, 금리 동결해야\"…인상 위원도 \"속도 조절\" - 아시아경제", "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRZWVVemc5TF91SHNQQllCR0MxV3lQU0FGeUFOYkhmODhydDZLUGJxWjFmMjFkVWtDZFpPUXMyR0M4WFM3ME03TnVBcEw2bjZCSGZqemYwV1habXljcWV4NQ?oc=5", "source": "아시아경제"},
+        {"title": "코픽스 3.74%…변동형 주담대 금리 상승 압력 - 코리아리포트", "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LNjB4eWM0dGNKT1NLWkhKSDUwZ0d4eWJNOVRkanhPdC1YT0lJSndCd2k4aEJyem9RTG9HbVBsSGl3YkJDZlVHM09McFNBcjdHZl9tTEZBUVZjQ3U2Nm8xY1J0R2FROFBVVEFJdzU5Nm8?oc=5", "source": "코리아리포트"},
+        {"title": "기준금리 인상에도 대출금리 내리는 은행권…예대금리차 1%p - 메디컬투데이", "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfdVZsbWV1X1VyNkZWbFVfdlk4Tng3TDEwMTJMSUJQRE5mampfNW5RNTFwMG83LVlaX3dIaDlsbjdESDNLem1hREpIMUFERkppdFZGX3JNck5VVmxmbVc1Q0JnVUVCMmZaQnIxdQ?oc=5", "source": "메디컬투데이"},
+        {"title": "1000대 기업 34%, 자체 자금 부족…금리 인상에 차입 부담↑ - ER 이코노믹리뷰", "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wbFFNbmR6U1RqUk9TYk8yOS1QX2JUTy1hbkdTWkxiWkpTY254aks4ekJ4bnlrV3FjRHlYZVpQRWs4V3dvZHhZX1hlN1BkVzNPTU9LTFlMN05UaTlDZi02TGRrUlRnaGVlWWpiYg?oc=5", "source": "ER 이코노믹리뷰"},
+        {"title": "글로벌 '도미노 긴축' 돌입⋯韓도 금리 인상 압력↑ - 메트로신문", "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLV2dGRE1ZN0NyTVhGakw1OFBUenJQT2ppRTlfdVJGZjVSSzNxbHQ2Q1BRYWJWSURqRUsyRGNzS2xpWXl3ZXU2dEJzZXVlZWhOZmVUVml0d3V4UXd1SVFYRA?oc=5", "source": "메트로신문"},
+        {"title": "글로벌 재긴축 도미노… 美 이어 日·英·유로존 금리 인상 전망 - 조선일보", "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSkU0VGR3RUxMSm95RzhicXJoZjdydXVBanRxMDRzOXFRb2VNYzl5ZGhlVnRuZXYxNjlSSjJYcWdoaUUtRWttRWwzMGdfZVBwZ21QdmdfLWJJVnZoRnBDY0pzSnhMeHY5MXhfTE8zSGx3SC1jMUdCbU14amtUVGt4MkZ0aENaVS14Z2twaU1n?oc=5", "source": "조선일보"},
+        {"title": "세인트루이스 연은 총재 \"내년 봄까지 금리 추가 인상\" - KBS 뉴스", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zSVRlOWM1QUdUR1dqLWM2ZHFsczlfaFo3UEpRdW5Yay01UjFPZnhRYzc2MXRBcF9fTHFGTGxhV2lkYlJCaFUzWkUzOHRlYzFfYlpuWGVDcUd0bDg?oc=5", "source": "KBS 뉴스"},
+        {"title": "\"반도체 효과 내수 확산? 아직 미흡\"…금리 올린 11월, 금통위 내부선 '이견' - 조선일보", "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUxXbUpJejBGMHdUTGMweGRCTkRWMThlLU5TN2pya0FSY3FiMzl2bFhoYl9NQzJVbm1paVowcEhMYTZyMkRhQmFRcERXQkUzbW16ZTNqdmtPc2JyNzdPSnVSM2FvQ3dpTFJacGM1NG43NjkxUTZQNHJtN0RxTEcxckUtMDEwRHdfRlp1UkNR?oc=5", "source": "조선일보"},
+        {"title": "대출금리 뛰자 4대 은행 이자이익 38조 전망… 또 사상 최대 - IT조선", "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SYTlxOXY4TVVtVkFnRWlMSU1rc0sxaDh0R0JpOHd1VU9ZcGpPLVEwT1FCWFZBWFEwdG1RU3VIZldSd21tRHB3SXNjSEFfMFRYX0twS3R4cUNwcXJLQVdGOU8yN2tDaHpVdk10R3BIVljSAXRBVV95cUxOUnJXenMxRnlDZWMwWnliZ0ZkaEcwZE11ZGFkZnY2MldZTjQ4OHE2UEo5M0E3TW05aVFQblFyeko4R2ljVWZVdjZBRU53NkktOFUzTXEzRUgxdDZrekIxM2VQTFFPb2gxdVpNXzJ1amRtakM2dA?oc=5", "source": "IT조선"}
+      ]
+    },
+    {
+      "title": "부동산 시장 양극화, 서울 보유세 인상 vs 전셋값 급등",
+      "summary": "정부의 부동산 세제개편이 확정되면서 서울 단독주택 공시가격이 5.5% 뛰어 강남·한강벨트를 중심으로 보유세 부담이 크게 늘어난다. 동시에 갭투자 규제 등으로 전세 매물이 줄며 수도권 중위 전셋값이 3억원을 돌파했고, 일부 세입자는 전셋값을 3억원이나 올려 받으려는 집주인과 갈등을 빚고 있다. 반면 세종을 제외한 충남권 등 지방 부동산 시장은 거래 침체가 이어져 지역별 양극화가 뚜렷하다. 집을 사기 위해 퇴직연금을 깨는 사례도 사상 처음 2조원을 넘어섰다.",
+      "importance": "상",
+      "articles": [
+        {"title": "부동산 세제개편 확정…내년 서울 아파트 ‘급매’ 쏟아질까요? - 한겨레", "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nVE51TlhpcGh0d2pxUUtpZUU1WGtlcXZETS1BMGhjSWlucXdDQXpGSXpfQVJ5VXNkdFhnTVR0VVp0dTZzMGZ4d3FyT0pvZE1Ja0JQVkF5REEzRlBJSkdXeUZya3NYbGhh?oc=5", "source": "한겨레"},
+        {"title": "서울 단독주택 5.5% 뛰어…강남·한강벨트 보유세 확 오른다 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vVExEdTlGSWpCanFnbWFmNklfdHZhZTM5cldheHk0eGhZQTE2YWNxUWEtSm95M3IzUWNkWENOT1hieGZoQ0lNMklQS2RVMzRqeXVVSFlPTEdzQQ?oc=5", "source": "한국경제"},
+        {"title": "서울 재개발 토지, 부부 공동명의도 입주권 받는다 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBndkRtcjd6eWVQY2ZhOFVzakFTRnFoWXJuVlVTanNmOGNTZUZ3LTl5S1VsQ1hOMmlBcmMwZnRKZnpVeG9pRnlMVWJLYWZ4MWN6djdLQ1dMSEowZw?oc=5", "source": "한국경제"},
+        {"title": "수도권 중위 전셋값 3억 돌파 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FTHkzVndzS2s5VmZyTWtkc3FHUFU2bV96SFRGUE5oTHVyTkVlNUhELUpTZ2Yzb1dYaU9ENDZvNENlVjhuTG5hN0xFRUZkR1h2eXhLdTU4YVBBQQ?oc=5", "source": "한국경제"},
+        {"title": "\"세입자 울고불고 난리\"…전셋값 3억 올린 집주인 하소연 [이러쿵저러쿵] - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pME92LXIyTjM4MkhlcS1ieFFaRFpQTmdLNV92S0QxTWNSZ01CYzFZOTQ1bXItcHhDNW41bTh3MUplbHp4SXVIblZSbWtUN0xZRklleTBPZHhkdw?oc=5", "source": "한국경제"},
+        {"title": "집값 잡으려 갭투자 막았는데…세입자들까지 '속앓이' [시장톡] - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IU0FOWDQzZXZwRHdtSUdpWWxQZlAyb3l4QUxLdXFoX3AzTnl0V2JXTUp3SVNuTjlsQ3YyZmJ3U3RVelE0MzVwLVl6NzJybzMxU05kVVQwaDQxdw?oc=5", "source": "한국경제"},
+        {"title": "세종 독주·충남 약세…엇갈린 충청권 주택시장 - 금강일보", "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yWHhDUTc1bzJtN0VNTFF4NHBrZEoxZFE4N05Cb0RXQ0RDOUZ0X3NYNUxtZWRscEgtSkdRRlczd0paVEFTbnc2V1p6SkxUX0xtSHBmc3JIdVpNU1pCZDN5UjZ5XzkxZVowdVE?oc=5", "source": "금강일보"},
+        {"title": "집 사려고 깬 퇴직연금, 처음으로 2조원 넘었다 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43UWpRMFhqaDF5VEl3aXRGYXF0RVFPZkdKX0JhVERmbVlCNkR1SnB3Z2t3dTJuTE5felF3Y2xQTjN4Xy1DQXpkZmg5bVNtbWVHLUtrYWN6emNqdw?oc=5", "source": "한국경제"},
+        {"title": "토허구역 만료 임박…시장 여건 따른 '지역별 차등 조정론' 부상 - 뉴시스", "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iMjRDWHJScE51YThwSEp6eUx4MTBPQ2EtRWJ5VEswaGhHektHclJJNm1WMUZ2WC1fS3F5aUJjZnlkeU0xc1JJVnlkT0RCNmx2OTBMS2RlVkdoUHV2Wlh2YdIBeEFVX3lxTFBES2R1SjNTUThOV3BxbzBKcGxQdmJNMjNlT1BBTnB3ZzRSd19HYjlmelhBM2poM0JXSkpxSExfMGxNNVlEQkxybVBLTWltWF9XMGp4ME1OWGtHLTh4WnVjNG1tRTlHM2Z0bVFLdkI4U2J5M1ZFRWNraw?oc=5", "source": "뉴시스"},
+        {"title": "얼어붙은 부동산 시장 '꿈틀'… 7개월만에 거래량 반등 - 머니투데이", "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rZHhpSGdzaVlCbG11d0l2WVBidkozdkRJaGV3Z1ZrOXY4S2NVY1hzckhUdmZrOUZhYzE4OXB0RjVSNzNlWF9Bc0o0eWhNTkdrS1Fzc2w3bTdWWDdPTVJaeVNHUVg3VWxQUHfSAW9BVV95cUxQU09CN25PQ2Jla0ppek9zS2txemEyN204Zm9lMGJrRktidGJzRENfNTJ4bFJ4VWtsRUZ4NDY1VEU0Vi05VjJsdUdHbGF3Ni1hbTJnZnVGXzNaNnBtNmJTRTZjcmdjTGgxTU1fVTdQTnc?oc=5", "source": "머니투데이"}
+      ]
+    },
+    {
+      "title": "삼성 계열사, 기본급 최대 300~400% 특별격려금 지급",
+      "summary": "삼성전자 외에 삼성전기·삼성중공업·삼성SDI 등 실적 호조를 보인 6개 계열사가 임직원에게 월 기본급의 최대 300%(일부 매체는 400%로 보도)에 달하는 특별격려금을 지급하기로 했다. 삼성은 주식보상제도도 함께 확대하기로 했다.",
+      "importance": "중",
+      "articles": [
+        {"title": "삼성, 실적 호조 6개사에 최대 300% 특별격려금…주식보상도 확대 - 뉴시안", "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xb29ZUEZyQ3NPOG9QYUhhYWhRN0dTNDZ4VXMzSmptd0dLTU1vdVRzXy0wUW1mZ0RRNEw4R2JmbG9CQ094RFFhWHFtalV5OERkelVOUTlVMFE2UmpnQzhlU3YxdFBnX2cxdWthZA?oc=5", "source": "뉴시안"},
+        {"title": "삼성, 전기·중공업 등 6곳에 최대 300% 한계돌파 격려금 - 연합뉴스", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fWEgzQVNEOGpFQ1NxaUZ6bk5ueDJjVV9VUFFTRjNxeEpYN3hzMHhuQWdKMmZTOGZZY043UmFEcTM3ME1FQjNPLUJoODBqdXU3bC1HeXZOeWFzdnPSAWBBVV95cUxQNjRwb3FJN2p6SzdLaEFoYURkQVAxSFNEMW41WkU2WmZucmdxMTdwbGkyWVhISE1mOThycmdDRVE5Zm1Ca1FrTnlTeW9GdUkxVWw2YkdaTVQ1U3dLYXQwWVM?oc=5", "source": "연합뉴스"},
+        {"title": "삼성전자 밖도 '성과급 잔치'…6개 계열사 최대 400% 수령 - 뉴스톱", "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tZVc4aFVSM1NZVDR4XzlIYm9meVdBak42SDRQY3JtN2s4czZHQjRLTEhDSllVUUtieGVEWVY4RlNLZVFudUhGUEc5QXJscEhsdkRVaFZVbVlRc0RBYXc?oc=5", "source": "뉴스톱"},
+        {"title": "“성과급에 주식까지” 삼성 역대급 보상 - 한경매거진", "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15MGl0aTUtbVUxRmFpMVM4cm9nVUZqZFVfcnFncG5nSmljUFJZYk9zb0toN1kzZm8teVIwYUdyT0RZSnJVN285NEZ2alM1YXdyeVVBYzdBT1IyZV9DSXJ3UmRMaGNoUC1PQ0NuUw?oc=5", "source": "한경매거진"}
+      ]
+    },
+    {
+      "title": "삼성SDI, 美 ESS 수주·특허 호재 속 LFP 세액공제 딜레마",
+      "summary": "삼성SDI가 미국에서 3조원대, 10GWh 규모의 ESS(에너지저장장치) 배터리를 수주했다. 또한 전해액 특허 888건을 보유해 세계 1위에 올라 미국 전체 출원량보다 많은 것으로 나타났다. 다만 미국의 LFP 배터리 세액공제 축소로 가격 경쟁력 확보에 어려움을 겪는 등 LFP 사업에서는 딜레마에 직면해 있다.",
+      "importance": "중",
+      "articles": [
+        {"title": "삼성SDI 美서 3조원대 ESS 배터리 수주 10GWh 물량 확보 - 한국신용신문", "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DQTNtZjk4cGZQUkVmcFlnbW1FWUFHTXVjUXpLNWVJbHBzUm01STY0dUJaU2dsOF9iS3ozcXVuMzJTeWkzS2h1Tm9ySlB5LUZFWlVEZWpnc3FtVnk2Z2U1TnBRdk5wbDJ6U1ZB?oc=5", "source": "한국신용신문"},
+        {"title": "삼성SDI 전해액 특허 888건…미국 전체 출원보다 많았다 - 뉴스후플러스", "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5qR1N4aUttejFJUmZLOWVEaGZEX01ndWhiWEJ5V2F5V2g2UlUyMF9BQWZvTm50aGtKUFF5NGQ2WmFqcC11TjlVcnNwbHc3eWRYMFFCX0t4MnA0d1llNVlzZDhHZFJBcEtnRS1KanRR?oc=5", "source": "뉴스후플러스"},
+        {"title": "韓, '위성의 눈' 특허 증가율 세계 1위...차세대 배터리 전해액 삼성SDI 1위 - 파이낸셜뉴스", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QWTNlUXFIZjlLNTlvSjNDcHZ4UzNLRFY2b1BOUWkxUEx0Q0ItT2FsU1NOaUJhMU1SM21BQXZMUGctOWRBTFlVLUxtcXEzM0VVeHVteGxjQ2UxZw?oc=5", "source": "파이낸셜뉴스"},
+        {"title": "삼성SDI 美 LFP 사업, 세액공제 축소에 가격 경쟁 '딜레마' - Daum", "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFAwUkJSUVU3NFZnbmZsSDdzUFFqQzJxRk5sdlR2T25LYVUxcjNZRVVqelpsZGNCYmExMV81T1FSQzhuOS1GZUE?oc=5", "source": "Daum"},
+        {"title": "삼원계는 남고 LFP는 모자랄 유럽···K배터리 투자 고민 깊어져 - 시사저널e", "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53eG5jVnRBM284RXpqcVNHaXdfZ3k0RlpjUjZxa2o2VWhiME5CWDlhTG1HVnVnWEUwVUxlSEd6ek9HX0ZNekVvWjlmbzBRbEo0R2szR3BWSVk4N0pHS0RQVHgtNGYzdGNicVI0WWJUVlFRUdIBdkFVX3lxTE9rRmNSUkp3ckR4WXFJSHdLN2Z3ci1TQm85aXlabEl2dThrVDREcHRmbDZZcWlla0NObU9oaHlGb2NNWWdkYjRRbkVrdjNjTHpqU1lzRG1BeVFwd2dKWUE0SEQ0djBKUG1VaERaRktOVVFZWXFyWkE?oc=5", "source": "시사저널e"}
+      ]
+    },
+    {
+      "title": "최태원 SK, 한일 경제공동체 구상 가속",
+      "summary": "최태원 SK그룹 회장이 20년 전부터 구상해온 '한·일 경제블록'을 일본 직접 투자를 통해 실행에 옮길 것으로 알려졌다. 이와 관련해 SK는 일본 미야기현에 첫 반도체 공장을 짓는 방안을 추진 중이며, 일본 정부로부터 TSMC급 지원을 받는 방안도 논의되고 있다.",
+      "importance": "중",
+      "articles": [
+        {"title": "최태원, 20년전부터 '韓日 경제블록' 구상…日 직접 투자로 실행 나설 듯 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94Ymc0TThZaVJ6M1lKUnhUNHZXZWM1bEI5Ull5cEJoc3lKNlY4WGE0Y1pDNGRLSGN4ekdhdl9haU5CcUZ6RE9xWDVmeUFWNk83VUVHZFZQSDZTdw?oc=5", "source": "한국경제"},
+        {"title": "최태원의 '한·일 경제공동체' 속도 낸다 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RRmRGYk42b0VzdFRjV1h3eEpvNWdtZE9oTmhtWTVFRVJTWUlzTURKYVplUllyUFFKaUdHNlVsWGNGaXdrQnJEVXQ1cVkxZG1odC12c2Fya1Z1UQ?oc=5", "source": "한국경제"},
+        {"title": "[단독] SK, 일본 정부에 'TSMC급 지원' 받나…미야기에 첫 반도체 공장 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByOFp2b3hpV25hUVlXbHZaSHZZNE1BUnNURHlLOGxwRkF1ajhyalFNM1VFOUw0eWZLWVRtU2lIYXV0SG4xMU5VZ2VpWExLUlNGdk9GVm1zcmlDZw?oc=5", "source": "한국경제"}
+      ]
+    },
+    {
+      "title": "반도체 호황 속 체감경기 냉각, 소비 위축",
+      "summary": "반도체 수출 호황으로 한국이 역대 최대 실적을 거두고 있다는 평가가 나오지만, 실제로는 다이소 등 저가 매장으로 소비가 몰리고 백화점·마트·외식업 결제액은 급감하는 등 체감 경기는 반대로 움직이고 있다. 반도체 호황의 과실이 내수로 확산되지 못하면서 '한국 경제의 민낯'이라는 지적이 나온다.",
+      "importance": "중",
+      "articles": [
+        {"title": "'요즘 다이소만 가요'…백화점·마트·외식업 결제액 급감 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SdEdDa1h2RExaQ0EtbGhlbDVTc29fQkFSNHpoMnJOaTlCX0R1N19ETFNHcC1FYmhRcVEwZlhHRWlCVWJTMkhjeDU3dUdIc1V6QmprdzZxcWQyZw?oc=5", "source": "한국경제"},
+        {"title": "\"단군 이래 가장 많이 벌었다는데…\" 한국 경제 민낯을 들추다 - 연합뉴스", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVUU1mRXFEVEJBMnlja0dTdkhWQTJPQkRSZWxaZHJmUG5tUlpMSGNGUWZSaElpSnU4V210azBsVFptVmlrZ2JqdTRIUVlvZnVuNFFzV09Eb3FWZlHSAWBBVV95cUxPY3JxOF9pNk1RZzRCSDVrY0hyQ1ppckVpc1Zwc2xyd3lNWldpcE5oLUJKeFA4dHNOWlNPMHdIVTItNGV1bjNtMjdDVWZaUkw0Z1BzbHpJMUJ3TjdoUTV0WmU?oc=5", "source": "연합뉴스"},
+        {"title": "반도체 호황인데 한국 경제는 강해졌나[우보세] - 머니투데이", "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BWEd4dUtPUDhweHhiU2JhZmQzQzBCQjlBbHdfNy1YeVlYUk1MOVJjajZBRlVQeElfcWw3YVNMaEF0Nl9BSkxqZEpWb3ZUb3doeVkzc0MzVC1KeE9XMklSTXNjVUl2dVRjTGJLWdIBckFVX3lxTE9VTlFZaGFkb29XMmE0ZDdNZXJ6dEFnbWhFdzJnN1dYbGdScHdLaWNxekV0c3lPOUhscHJTTmdHZ0dNWGxIUnFtQ3Z0N2FMZ3ZzMW50NGJIdDJrR3B2ck9kTHQ3XzlDS1dFdTY0dUVFRm80UQ?oc=5", "source": "머니투데이"},
+        {"title": "[목멱칼럼]다시 고금리 시대, 한국 경제는 안녕한가 - 이데일리", "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcjVtQmNVNWJrWXBQbWQ5TjZuREZrQ2FjdkhlLXFBTy1oeklrQklYU1VmT2RWWkFiaDZBTkNJa1FScnZRNGRfMDVFWHY2Q0pPTmxabW05ancyM1IzMEtFQlJaOVkxNlY3aTBsM3VYbk55aFhTenlTZGRUSm93RWVwZw?oc=5", "source": "이데일리"}
+      ]
+    },
+    {
+      "title": "Hims & Hers, Barclays 투자의견 하향에 주가 급락",
+      "summary": "미국 원격의료 기업 Hims & Hers Health가 Barclays의 투자의견 하향(Equal-Weight, 목표주가 60% 삭감) 이후 주가가 급락해 52주 신저가, 2년여 만의 최저치를 기록했다. 경쟁 심화와 성장 둔화 우려가 겹치며 올해 최악의 하락장을 기록 중이다.",
+      "importance": "하",
+      "articles": [
+        {"title": "Hims & Hers Health Drops 5.8% After Barclays Downgrades to Equal-Weight - AlphaStreet", "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVViUmpLOU9KYzFaU3RxcTljZlkxd1ZfNzJheEQwVXlFSDc0ajZtRTVrSGhHSUMzQlpWb2pRYS1mcnpqXy1sVXp6N290VDFJOGhXNjFFbmVDVWJxQUlOTmVpU2toRmNLY2dhbkxFRlhCWFhpaWdGSXllYU1GR3htdjk5WUtoY1BNT3JuRFNjbmV6WEEtc0lhaHZhU05QM2fSAZ8BQVVfeXFMTnVVYlJqSzlPSmMxWlN0cXE5Y2ZZMXdWXzcyYXhEMFV5RUg3NGo2bUU1a0hoR0lDM0JaVm9qUWEtZnJ6al8tbFV6ejdvdFQxSThoVzYxRW5lQ1VicUFJTk5laVNraEZjS2NnYW5MRUZYQlhYaWlnRkl5ZWFNRkd4bXY5OVlLaGNQTU9ybkRTY25lelhBLXNJYWh2YVNOUDNn?oc=5", "source": "AlphaStreet"},
+        {"title": "Hims & Hers Sinks 6% to 2.5-Year Low as Barclays Slashes Its Price Target by 60% - TIKR.com", "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNWN1R3pLLVJNbVM4ZFpvT1hFQ3FXdzM3dWgyM0VnMXZyMXNjTVFfaUhxbHc1SnBfV0NBVERIOWpiLUdtWlNIdGRpSkI3WHJXcE5jZkRtM2JTWkxyQVFDY1NXMEduenZvZkl5M2Jla0tqb0lwLV9YQmVMWXZRWndDNld5Um5EUGY4QlRreGpwclAwQzdNazRSLU00SDZBV3BQcVlERnI1QjJ4dnMydnl4Y2tubkZOZw?oc=5", "source": "TIKR.com"},
+        {"title": "Hims & Hers Shares Dip Toward 52-Week Low After Barclays Downgrade - 재경일보", "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sX1lrYmpwVU5HQ0k4T3VweHlDdThJTF8zSWxuc2JxT3Vpb0d0YVFoeUlnMkNBb2dod3ZmRUJFY3ZWVFlUaTRSUEJadllvRHFTRVpOMkhKNmhac2tWRUpqMVVB?oc=5", "source": "재경일보"},
+        {"title": "Hims & Hers Health slides 8% on Barclays downgrade (HIMS) - Seeking Alpha", "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ0pvV0p2czZxSGFDU09VbUVlZGx1aWNMVmNvNWtGd2R6U0pja3hoaHZENzVwenJLUkE4MElNSUtPLTh0bHVYR2ltMjktLU1GVnhsdGRnQ3NVQ29FNTNfMFJYUk5vWmc3SVlPTC1kSEpQZXBvaHpYSWhUWk9PSU1UOUdZQ01paUZSYmJ0b3FB?oc=5", "source": "Seeking Alpha"},
+        {"title": "Hims & Hers Stock Paces Worst Year Ever as Rivals Close In - Barron's", "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcFR6aGxSYkwza2xyZ043aDhaSF9MaUVDM29BUTlNVlZMMGhFaVh3U3ZfUE5hMW42YXBzUGJkUXhoVC1WLW9BWmc3OW9LUHZxY29TYm5paElLNG9CblV0MXZuVFdueGxfdHRWeVJiNjBqQW5xbWMtWEpMUElnTnI3RQ?oc=5", "source": "Barron's"},
+        {"title": "Hims & Hers Falls as Downgrade Adds to Growth and Competition Concerns - Quiver Quantitative", "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNay1KTjFZZHYyVExtb3p5bnkzNXUtb2RYd3VKYy16NURzRGE1aGg5cnVRa3B3RGZ5eEpuM0RxbmppeHVqZG1UR25EQWtGZzdHNHdWeVJTTVJpRFA4TXFobTN4ZUJxQUQyenpNeTZmYUktTldPSG1oQzZaTDZzbkNvcmZIS2RWN3ZlZUhYcVZpX1RrQTBfZTUwZ0xmdk5INGVtYVlMc3YzaUs?oc=5", "source": "Quiver Quantitative"}
+      ]
+    },
+    {
+      "title": "루비오 美 국무장관, 내달 초 방한",
+      "summary": "마코 루비오 미국 국무장관이 내달 초 한국을 방문할 예정이다. 이번 방한은 한미 공조를 재확인하는 자리가 될 것으로 전망된다.",
+      "importance": "하",
+      "articles": [
+        {"title": "루비오 美 국무장관, 내달초 방한한다 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCR191LXN0TmN0ZllfVUtpTEctdGppSHZ1OHJXTFZIMW56M0lGbExKMU5iX3B0cXVTYWlkVHNJNWpiZFJPVUNDZjhMSUo2RUp3UmEzbUN6RVN5UQ?oc=5", "source": "한국경제"},
+        {"title": "[단독] 美 루비오 국무장관 다음달 방한…한미 공조 재확인 - 한국경제", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzVWlDTzlmQXhTUEpkQ2RpVy1adkVmQUxXWlNPQWl2NGN2TFd3a1RxeUpycjNLUmNuM1BVMnZoeFBHVl9sbjM2UzdiQkd1bDMzU25CdGl2UXRkUQ?oc=5", "source": "한국경제"}
+      ]
+    }
+  ]
+}
