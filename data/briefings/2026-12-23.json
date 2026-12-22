@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-23",
+  "topics": [
+    {
+      "title": "美, 대중 반도체 수출통제 강화법 통과…코스피 2.21% 급락",
+      "summary": "트럼프 대통령의 반대에도 미국 의회가 만장일치로 대중국 반도체 수출 통제를 강화하는 법안을 통과시켰다. 이 여파로 삼성전자·SK하이닉스 등 반도체 대형주가 급락하며 코스피는 2.21% 하락한 5173.41에 마감해 5200선이 무너졌다. 외국인 투자자는 13거래일 연속 순매도를 이어가며 이날만 1.1조원어치를 팔았고, 중국 정부는 이번 조치에 강력히 반발했다.",
+      "importance": "상",
+      "articles": [
+        {"title": "[증시분석] 미국 반도체 규제 충격에 코스피 2.21% 급락…한국 반도체 위기인가 기회인가", "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fODhZd2ZIbklkWmFxeVFWMlFicXBId2JLSWR1MkVzWUIwUmkydkJTeExYVlBzTU14Q1liRnh3d3BuVk1mY0dCUVd0SlZUWGx4dGI3RHNYbFMzUXVlZVdZVFNRQUVkWFlsWXhRU3JmYw?oc=5", "source": "강릉뉴스"},
+        {"title": "[마감시황] 코스피 5200선 내줬다…美 수출통제 직격탄", "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vVWthSVFyaUhhX3ZiSTctaVJqTm5jVXBtMkg0bGw1Qkctc1pmWDNDcDByVHVfSVhGZnl1TTRqYnlwcGVJaVN4S0xHMlljbmk2VVA3WnVLWmdYMEZLczBtQ2UzTHlxcmNl?oc=5", "source": "자본시장뉴스"},
+        {"title": "美 반도체 수출통제법 통과에 삼성전자·SK하이닉스 급락…코스피 5200선 붕괴", "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HMWZLd2pOMkZ0YmhSSWR1cHVkQm1ULXdKd2s4Ulptd0g2V0xnT2ctNFNKNFVnWDFJNG9KS0wzQkVYdklKeFdoTnh0aVZscWxDbFNKQjhYeW1aTTZhZTJrdA?oc=5", "source": "https://www.theconnectmoney.com/"},
+        {"title": "美 '반도체 中수출 통제법' 통과에…中 강력 반발", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxSzBFVmpBWnpWb0hpTTFIVWVKNXZxZ2hxS0RCTlF1ckJ2eldISm9tWDRlUlpBbVI5Q1BDTW8xXzFuMWNwLV91NHdUQ0k1SkRjUVh0UFZxMUExZw?oc=5", "source": "한국경제"},
+        {"title": "美 의회 만장일치로 中 반도체 옥죄기…고개 드는 현실론 [이상은의 워싱턴나우]", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DQ19iZ0lOekdqeGJNZkJSVm82Ym1aZ0REUFhhNjB2NnU3RmhwdEtEOUUtZE1laTZFLU1ubnBKdllKakVTTXdqX2c0QUUzd1hGdTZYaFJFeWFjUQ?oc=5", "source": "한국경제"},
+        {"title": "코스피 2.21% 급락…美 반도체 수출 규제에 외국인 1.1조 팔자", "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zc1dFcXFvVk5jd3hBT2FSaTVSTUY2SVROdzN0VjJnTDV3dVFjMjlZRzJyVVRZUmtTVVFCanhpWkcyR0FhTkE1S2xWTWxtYVZ2eElJNWJNQzZJYmthcV9KTDV5U2RsQ01zTXhFTVoxUFrSAXRBVV95cUxPY2l1b0V4S1dEU0Q5UEh3OWtJQ1hRTTJPaXF5RktYUzRWNmpWQnRyZ0F2T2JBSk5JWUJkbGZxX2N1RkU5ZmtaRVhfSVc2aUQ2Q1JwU2ZLRDdXcVhGeEhFNmJOSTYtNVBTendHUUtxVU5aWWtVTw?oc=5", "source": "산경투데이"},
+        {"title": "[마감시황] 반도체주 급락에 밀린 코스피...2.21% 하락 5173.41에 마감", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uY2FxRWQ5SFZDcS1sbEtvTXlIcUVJV0YxUWtpOUZNUnhjUVNXWEZJRG9vclR5RHRmTWRGNGE5MXhTTlIwSjFQUzFpWU9wMlBmVTZBSEw0aW52QQ?oc=5", "source": "한국경제"},
+        {"title": "올해 외인 순매도 85%는 삼전·하닉…'반도체 코스피' 1년[2026 증시 결산]", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56Mm1jQ2kwZXBNVWNvVXFVbHRFSl9lakp0ZmwxMW81NU9iS1M4VkxtbmRoaHpaaGs4QVZFeGh4TVplZFFwWGM1SHRXVC1Dc1FNSW5FeTZfc1U3TU0?oc=5", "source": "에너지경제신문"},
+        {"title": "트럼프 반대에도…美 의회, 대중 반도체 규제 강화법 만장일치", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VN3RYYWZnTFdHUi1lUUJHR2FBZk12TXhaSGw1elRpRlg3YVo5ZTNUQjlLQUtyeTJkazBjbUV1ZGRQSGt0SzNtc3JhUHl3NDdaZmlJb0ZlZFJGUQ?oc=5", "source": "한국경제"}
+      ]
+    },
+    {
+      "title": "코스피 급락에 원/달러 환율 반등, 강달러 기조 지속",
+      "summary": "코스피 급락과 외국인 매도세 여파로 원/달러 환율이 반등해 1339.3원에 마감했다. 외국인은 13거래일 연속 '셀 코리아'를 이어갔으며 달러인덱스는 21개월 만에 최고 수준을 기록해 강달러 흐름이 재확인됐다. 고금리 기조가 겹치며 증시와 환율이 동반 흔들리는 모습이다.",
+      "importance": "상",
+      "articles": [
+        {"title": "원·달러 환율, 코스피 급락에 반등해 1339.3원 마감...6.9원↑", "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RLUNEdVNvS3RJOUlQdUVHSW9udk5acDNRTkVpWkgtRTJCMTV4X203QjcwUmhZSXhmQ1RBenc3SXFnVU9LVGhkUlVuN2N6a2JqdV9ZNmo1cFQxMXFla0RlX1RwTnE?oc=5", "source": "베타뉴스"},
+        {"title": "[외환] 외국인 13거래일 매도…환율 1339.3원 반등", "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5NVkFHN0k2MEE4bWpNTFpBLXl2UVh4WXlBbzd4di1jck1VbzIyZU9FaXI1OUtyNFNFT1FwX2lrUXNyNUxVcU40MDRJYWQ1MUVUSTNkQkJNd2hKM2Zfb1ppcDhnUVJKaEhB?oc=5", "source": "자본시장뉴스"},
+        {"title": "[외환+] 13거래일째 '셀 코리아'···원·달러 환율, 1340원 턱밑", "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tSW5nRHlHeG9CRE85RHY0VVVfLWVvZXY3QlZ5VGVJWXY0MU9QVnc0STJtZU8yZTJmWThnWkFJMTlURktlM1lldjhRVW05M0x5NlJIZk9zZUtwWGZ2aEZkYlVOZnZVdnBQMmc?oc=5", "source": "서울파이낸스"},
+        {"title": "달러인덱스 21개월 만에 최고…'강달러' 귀환에 '1200원대 환율론' 시험대", "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wTk5hb3NKUkV4UkJ2cE01ME50SGhSaVB3bThNT0V4dWU5RUJHMWlNX3lfU1N0dXlRUFlCRUFYZDBUaG4yS1k0SzJFZDdlaW5SNlB2TVJyc1I2eG1kSW5HSGQyc3ZlTFlhTF95QlY4YmptZw?oc=5", "source": "인베스트조선"},
+        {"title": "[기획] 강달러·외인 12일째 이탈…고금리에 흔들리는 증시·환율", "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zQk9RRmZMbjF2VHNTMVNVRWxQOGY5RUtrTld3YTI1OTJSa3RFOFhRN3FkSnhyN29kbGE0S1ZjX0drcG1xMXNmck9tTjNzOGlnYjNVUVYwcFBPRU90T0xoMUFCTXE?oc=5", "source": "매일일보"}
+      ]
+    },
+    {
+      "title": "정부, 내년 성장률 3.9% 전망…민생 회복에 50조원 투입",
+      "summary": "정부가 올해 3.8%, 내년 3.9% 성장률 전망을 내놓으며 반도체 호황이 내년까지 이어질 것으로 봤다. 한국 경제는 38개국 중 2위 성과를 기록했지만 체감 경기는 여전히 냉랭해, 정부는 민생 회복을 위해 50조원을 투입하기로 했다.",
+      "importance": "상",
+      "articles": [
+        {"title": "\"내 삶은 팍팍\" 성장률 4% 온기 안 퍼진다...정부 '민생' 내세운 이유", "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BOHJzUGRMNmg3dmhTTkVSMGVUeE10OVQ0Mi1YV3dmMzRBd1doYVMxTHFXU3g0MndlUWFVZ2ozcFhjd1NxLUM2VGZfOFNKWHRIVWtvbV9sekFLV1p3OXlkbnFHTjNaTHdjU3Z30gFwQVVfeXFMT0F4RjJRSmRmVFU5TTJGX1BBMDVOdTR1RGMxU3ZzNlZFZE1iTDk3NUNXUzhiaUtTbU96SDJqUGN2TnJVemVjemhWYk95Y0ZwZjFxM2psV05hSkFZYzJ6YWRjYUpZYmJabW9ROXZlcGlLbg?oc=5", "source": "머니투데이"},
+        {"title": "\"반도체 호황, 내년까지 간다\"…한국 경제 성장률 3.9% 전망", "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5clVmUkxPTGN4MU1CV2FGSG5KRkljSXlCZ0F0dWRvMDlMNXpOcENCX2ZPV1ZmRk8tNEd0RlRpeTFKeGYtaWhxTmNBbDUxMXBzUkM0T2dB?oc=5", "source": "중앙일보"},
+        {"title": "[경제성과] 한국 경제, 38개국 중 2위…반도체 호황이 내수 회복으로 이어질까?", "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpY1JNLVVZTWl5QzBNOG5xWEVldldGaHMzNXJYWUFTWUw3SU0yYjJDU2x1REZKc3lQZlBlTXR0a2tTMm5mY1p0VDJWbGhnRTBrV3VnTjFyR2Fwazk5dHExZm1vbXFYUldTVGc?oc=5", "source": "nbn 시사경제"},
+        {"title": "\"내년 한국경제 3.9% 성장\"‥정부 '민생 프로젝트' 50조 투입", "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sVThzLTFwNWxSSVFDckZMUklmUDJyTXRrMU1JQUdROWJhSTNVNVM5Mkk5b1o3ZFZWa285c05wclctbWFLeGRPNmVRb1VvY2MzT2I4b1hmQ2tucmpzdnIyVDNnSldieG1UNkZtR0FGTGZZSTQyVWfSAXZBVV95cUxNTFB5VF93LVZ4eXZzeExCbW9CUUpBb3FuS0JyN1JzMGNhcmxKaWM4WWhDRU82Ym1uQ0w4djZXYldKb0FXUUFnLXYwcEhPUjJqa016YWppV2RvNVg1VjY0VExmdnIwbVM3MElORnlVajRjQnd4SjV3?oc=5", "source": "MBC 뉴스"},
+        {"title": "정부, 올해 3.8%·내년 3.9% 성장 제시…민생 회복에 50조원 투입", "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5NMlgzakNkRGVSVlA2TEVOMnRvb1lFbUFYd21lRk9EamhFSGlDam1sTmxqMHRlVWdPNzFvV2pUMXJTXzJndkU1NHpGcEd1QmNnOGVERg?oc=5", "source": "매일경제"},
+        {"title": "[그래픽] 2027년 한국 경제 전망", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBYzI2ajhRWS1KN2FXMXU5bE1Dd0RnOURla3FTZVUtSkhjd2dfSWg4ZGtvUTJPaVI2MExtcGEzd1R1aWtRNVdPb2w1MHJTWnFqU2NRbFB5aWxTUHfSAWBBVV95cUxNSWtHMHpyRVpsS3NPLS02akhRNWduWW44MVJZY1dzc3lqRE9XRlJoQXJWbDZweG1uQmVzZzNZa3lLR0Mzb3ZyNVhVN0NPYzV5RGpCallVdnZIWjBHSVVESmM?oc=5", "source": "연합뉴스"}
+      ]
+    },
+    {
+      "title": "가계대출 부담 가중…연체율 10년래 최고, 금리 내년 6%대 전망",
+      "summary": "은행권 가계대출 연체율이 10월 기준 10년 만에 최고치를 기록했고, 금리 인상 부담은 내년 4월부터 더 커질 전망이다. 올해 5%를 넘긴 은행 가계대출 금리는 새해 6%대까지 오를 수 있다는 관측이 나온다. 한국은행은 기준금리 3.25% 속 물가 안정 시점을 2028년 하반기로 내다봐 대출이자 부담이 더 길어질 것으로 보이며, 은행들은 가산금리를 낮춘 만큼 우대금리도 깎아 실제 대출자 체감 혜택은 크지 않다는 지적도 나온다.",
+      "importance": "상",
+      "articles": [
+        {"title": "은행 연체율 '10월 기준 10년래 최고'…금리 인상 부담 내년 4월부터 커진다", "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Wbkp6MUhCNlVCMG5TbXQ1UklMWm9zbEtFVHhtTGJnMm1zZTlZU19HYTBFbksyTTVaUzNpVkgtUFo5QzFiN2V3a2tzUDR0Nnp0Rkk0Y09qeTFsTmFHN0t3dmJqZWhWNEdI?oc=5", "source": "데일리팝"},
+        {"title": "올해 5% 훌쩍 넘긴 은행 가계대출 금리…새해 6%대 오르나", "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wTlFCWlZqZlliNHVRWWgyaFpsdnozdkhnWUJDQVI3ajd5R3NCR0pLZ1V3WUZLbEFMODZpT1owVWpkWVY1bk9uRy1PbmtnWEZIOERfUExXNjN0Nk1XUUdha9IBeEFVX3lxTE5Rb1hLWXpCeWNiUEZZYWowN0k3SjBhR0hVeElTR1JuRTlZRFZ1NFlzRy1oN1R6VHREV214SnROT3ZsR1dQSFlLRlIzWTBfOFh2OEpsRFpsYXN5eF82SjRMZXBteWtydDE2aGtjNXdxa0VEN1dOd0I1aA?oc=5", "source": "뉴시스"},
+        {"title": "한국은행, \"물가 안정 2028년 하반기\"…기준금리 3.25% 속 대출이자 부담 더 길어진다", "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kMEk5cEV5ODlkcHptNFU1OG83WlMyRjMzQkhWTHBiZC1JQnRYNUdSS0I5UlZ2UDlqZXRBU3ZyNUJ1bmNGY3QtdEFpVElmZkFtNDNWbjdTZXA4bEdkVFZHWW5PcGRUZHpYek9JRGowQWk?oc=5", "source": "미디어써치"},
+        {"title": "가산금리 내린 만큼 우대금리 깎았다…웃지 못한 대출자", "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KQUowRWoyRE5iamtGWHQ4Y1lZbm5ZVUJpNUFjMG1FTTI5cFdud2RnTGp2N01kWmFsSXppSmQ4VEZmcDhJRVdVX1AwQ1NtclNKbHc?oc=5", "source": "매일경제 마켓"},
+        {"title": "은행권, 대출 총량 리셋 앞두고 주담대 금리 잇단 인하", "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82X0tKR2J3cnpPQkRaeWtRMVJpOEpGdUFVcmpJM3haZ2MxOGhfdjlGNUdMY184ODFkb2ZvVndDMlNpMlhmZXh5TnhaTmtyQ0U1QkxMUUlkVDF3TUVFeS1VeUxXQkdSVHpBSXZscg?oc=5", "source": "센머니"}
+      ]
+    },
+    {
+      "title": "1인당 국민소득 5만달러 달성 가시권…환율이 관건",
+      "summary": "원/달러 환율이 1388.7원을 밑돌면 내년 한국의 1인당 국민총소득(GNI)이 사상 처음 5만달러를 넘어설 수 있다는 전망이 나왔다. 성장률과 물가 전망이 뒷받침되는 가운데 실제 달성 여부는 환율 수준에 달려 있다는 분석이다.",
+      "importance": "중",
+      "articles": [
+        {"title": "국민소득 5만달러 시대 열리나…환율 1388.7원 밑돌면 돌파", "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE43QVNVc21xeHBsamZzWDlwNTlzeG9FX2VrTjkxQ19tYTgwR2k5eDVkTWZySkhuN0xIdXo0Z3lzLWt3a053NmhVMlk4Vnh3NVdNVVE?oc=5", "source": "매일경제 마켓"},
+        {"title": "1인당 GDP 5만달러 고지…환율 1388.7원이 관건", "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rZWhQd2FlQzdISk9xdGN1eG40ZzZ4OWpVSm9VZDk2WUREekdUamxTS0FpdWR1OVA0RFpoWEl0WjlTWEJ1RERtd3gxSFFpX2F4VlZV0gFYQVVfeXFMTThjVXZfRFpiNHRrTk5iMUVwaVI4OGRhUnh5SzJJOU5XcnJSTFlLaGdMU2Y5cTRNZkNsTUxpcDZYZ2hib04xbUx3UUZEZnBUX3ZCZ3c2M3JiLQ?oc=5", "source": "SBS Biz"},
+        {"title": "내년 1인당 GDP 5만달러 보인다…환율 1,388.7원 밑돌면 달성", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UZzlsSERHbXQxMGM1M0FTZWNYRFVxal9HNkJtN3dtbHFER3pKQ28zeEptci1BaVpyZUU0RWJTTE03ejM5LXA0N3BGLWhMazNQQm1IaFF6NE5YeUE?oc=5", "source": "연합뉴스"}
+      ]
+    },
+    {
+      "title": "내년 코스피 전망 엇갈려…상단 9000 vs 재급락 우려",
+      "summary": "증권사들은 내년 코스피 상단으로 7500~9000을 제시하며 상반기 7500 탈환 가능성을 타진하면서도, 하반기에는 유가가 발목을 잡을 수 있다고 내다봤다. 반면 일각에서는 연초 코스피가 5700을 회복할지 4700을 재시험할지로 갈릴 수 있다는 상반된 시나리오도 제기돼 전망이 엇갈리고 있다.",
+      "importance": "중",
+      "articles": [
+        {"title": "\"내년 상반기 코스피 7500 탈환 타진…하반기엔 유가가 발목\" [2027 증시를 묻다]", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Pa3BNQTRJSnMwVWZzeEpZVlY5WXZUcUFiMENIMmlxZzJoSW8tQVpzOW1IVDdHY204bnhxa211dEQ5ZmZINmF1elhuakpjV2VTTkpVNVozWUN0dw?oc=5", "source": "한국경제"},
+        {"title": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시", "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeGpKT2o4WThwVGJXSDdObEdkWVFNcEpJSmVtNnZ0ZzVnbS1qT0lFVXpXWkRUSWJWLUN1REJwcUI3cUtJemVveDNsZjlRcDVzdmdNSDdOVlNMQ0k?oc=5", "source": "연합뉴스"},
+        {"title": "코스피 5,700 회복이냐 4,700 재시험이냐…연초 증시 가를 두 가지 시나리오", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwWGw5am9GcGNmaE82akpKQWFKbjZSTkZyY015SkdjYnlmUVYzMTdRbHItUVRpWGRZLXk1MXVjTzJPdGVnNC1GVlFQQThIOG8yRm1xR3dYbGR4QQ?oc=5", "source": "한국경제"}
+      ]
+    },
+    {
+      "title": "이재명 대통령 \"국가채무 늘더라도 가계빚 덜어줘야\"",
+      "summary": "이재명 대통령이 국가채무가 늘더라도 가계빚 부담을 덜어주는 쪽으로 정책을 펴야 한다는 입장을 밝혔다. 재정 건전성보다 민생 지원을 우선시하겠다는 취지로 해석된다.",
+      "importance": "중",
+      "articles": [
+        {"title": "이재명 대통령 \"국가채무 늘더라도 가계빚 덜어줘야\"", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JRTJTTWc1bkljaE1XUVR1QUJqY2xXMFJyM3diYVBIbWphSTUtWlhOb01YQ21zOFBIVmRURlltSDkzUlp0d3hDR3I3OHR1V2RYeHJBbmpZYWQ3QQ?oc=5", "source": "한국경제"}
+      ]
+    },
+    {
+      "title": "정부, 서민 주거·금융 지원책 잇따라 발표",
+      "summary": "정부가 저신용자를 위한 '월 1만원 상환' 대출 상품을 새로 출시하고, 만 39세까지 청년 버팀목대출 대상을 넓혀 수도권 전셋집은 4억원까지 지원하기로 했다. 또 혼인신고를 하면 내년부터 100만원을 지급하고, 1인 가구 원룸은 최소 19㎡ 이상으로 짓도록 기준을 강화하는 등 서민 주거·금융 지원책을 잇따라 내놨다.",
+      "importance": "중",
+      "articles": [
+        {"title": "저신용자 '月 1만원 갚는 대출' 나온다", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03OV9iY3h4MGpUSWliYTRPaEZqMHdPTXRKUnM4RGhFUjhsbjJpSXpwVFVvd1AyRXBaOGdYMkdhcXYycHUxQ0w3dmd2Mmw1eHlBbmpRWEMyT3Jpdw?oc=5", "source": "한국경제"},
+        {"title": "만 39세도 청년 버팀목대출…수도권 전셋집 4억까지 가능", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aU09BQU91TDVHVTlMUUJKVFJCR3VqWUkyVWVJYUdVQzJVMjUtV1lNajZzbmZfSUR3Y2hEZXB4RXJUMkhsTjNzYUZib0tNYVktanFyU21vZV9MQQ?oc=5", "source": "한국경제"},
+        {"title": "'혼인신고하세요, 돈 드립니다'…내년부터 100만원 쏜다", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PLV94VjRjMFZOVWxyU29uWGlXR19qQkV2RWVBeHhTcnVoLVBDeVQxV3RBOWdDSXppUjVSd0gxamhJRElyOXZjZzdKVE1tNFNnUXZLYkVHVkVuZw?oc=5", "source": "한국경제"},
+        {"title": "혼자 살아도 비좁은 원룸…19㎡ 이상으로 지어야", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uNkpxazVod2RrN05lVXhmVzNGalROelk5YjZ3Z1BldjI4dS1fVjh2bmlGR1AxUFVETlNCTmVjejhQNENzMXpsb1gyR0kxa013M2l2MG9mdWg5Zw?oc=5", "source": "한국경제"}
+      ]
+    },
+    {
+      "title": "충남 서천 인근 규모 4.2 지진 발생",
+      "summary": "기상청이 충남 서천 동쪽 해역에서 규모 4.2 지진이 발생했다고 속보로 전했다.",
+      "importance": "중",
+      "articles": [
+        {"title": "[속보] 기상청 \"충남 서천 동쪽서 규모 4.2 지진 발생\"", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oNkxtRmdFdl9SWWhWbWMtOWxFYXJmVkpvYnJRNUtUYkpQcG5nNHlmLVdEeVhUekE2Q29peEstZTVSM19jWnp1VG1ackNKb2NRMEFXa2NRR21zQQ?oc=5", "source": "한국경제"}
+      ]
+    },
+    {
+      "title": "부동산 시장, 외국인 위법거래 543건 적발·오피스 양극화 심화",
+      "summary": "국토교통부 등 당국이 외국인의 부동산 거래 중 위법 의심 사례 543건을 적발했다. 오피스 시장은 양극화가 심화돼 수서·성수 등 신흥 업무지구가 유망하다는 평가가 나왔으며, 11월 서울 아파트 실거래는 매매·전월세 모두 감소세를 보였다.",
+      "importance": "하",
+      "articles": [
+        {"title": "외국인 부동산 위법 의심 543건 적발", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnTXYwXzQ1TWdEX3o4Zmx3VU9ORmxoeU1XQURsVDhBeE9aUGlkdWIyX2syR1Z6dndyTnNxUXU2dFBjNUJra1U5alZ4MkEzNUVNUFRabnZrZm1mZw?oc=5", "source": "한국경제"},
+        {"title": "\"오피스 시장 양극화…신흥업무지구 수서·성수 유망\"", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CY0lZdncyV2ZFMUZhN3R1akJpQTJoY1MwZ010MlE4Vkg4Z3BYb0FGZWlPNWFKbGNYQ0JMNFhyeWZ1MFR1V25pWjlCS0g3OTZ4T01WeUVpTW9sZw?oc=5", "source": "한국경제"},
+        {"title": "11월 서울 아파트 실거래, 매매·전월세 '동반 감소'", "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMZDV5eV9Cb1UyUFFtZ1REQkRpQ21PaF9ua3VhNkdpM3B3bkJsZEcxS3pEaUtOY2w5aW9HVmE3VXc0RV9JUzlFQTFjcXpHWlpaalBBaU9WZV9jQQ?oc=5", "source": "한국경제"}
+      ]
+    }
+  ]
+}
