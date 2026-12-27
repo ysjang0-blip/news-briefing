@@ -4,7 +4,9 @@
 
 ## 사용법
 
-- **관심 키워드 바꾸기**: `config.json`의 `keywords` 목록을 수정하면 됩니다. 이 파일만 고치면 됩니다.
+- **관심 키워드 바꾸기 (휴대폰 가능)**: 구글 시트 [뉴스 브리핑 키워드](https://docs.google.com/spreadsheets/d/1oKywBhjuByU9rEC78sDl6xSOwAk8Q_oAWva8dSr7kJI/edit)에서 A열(한국 뉴스)·B열(미국 뉴스, 영어)에 한 칸에 하나씩 적으면 다음 브리핑부터 반영됩니다.
+  - 시트는 "링크가 있는 모든 사용자 — 뷰어"로 공유되어 있어야 합니다.
+  - 시트를 못 읽거나 시트가 통째로 비어 있으면 `config.json`의 `keywords` 목록을 대신 씁니다.
 - **지금 바로 갱신하기**: GitHub 저장소 → Actions 탭 → `daily-briefing` → `Run workflow` 버튼.
 - **브리핑 보기**: GitHub Pages 주소로 접속 (저장소 Settings → Pages에서 확인).
 

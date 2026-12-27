@@ -1,5 +1,7 @@
 {
   "_설명": "관심 키워드를 자유롭게 추가/삭제하세요. keywords는 한국 뉴스, keywords_us는 미국 뉴스(영문)에서 검색합니다.",
+  "_시트_설명": "keywords_sheet_csv의 구글 시트(A열 한국, B열 미국)가 우선입니다. 시트를 못 읽거나 비어 있으면 아래 keywords를 씁니다.",
+  "keywords_sheet_csv": "https://docs.google.com/spreadsheets/d/1oKywBhjuByU9rEC78sDl6xSOwAk8Q_oAWva8dSr7kJI/export?format=csv",
   "keywords": [
     "기준금리",
     "코스피 증시",

@@ -6,7 +6,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
-from fetch import parse_rss, filter_recent, dedupe, serialize_raw, rss_url, keyword_plan
+from fetch import (
+    parse_rss, filter_recent, dedupe, serialize_raw, rss_url, keyword_plan,
+    parse_sheet_keywords, apply_sheet_keywords,
+)
 
 SAMPLE_RSS = """<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
@@ -126,6 +129,57 @@ class TestSerializeRaw(unittest.TestCase):
         self.assertEqual(len(lines_with_title), 2)
         for line in lines_with_title:
             self.assertIn('"link"', line)
+
+
+class TestParseSheetKeywords(unittest.TestCase):
+    def test_reads_columns_and_skips_header(self):
+        csv_text = (
+            "한국 뉴스 키워드,미국 뉴스 키워드 (영어)\r\n"
+            "기준금리,Hims & Hers\r\n"
+            "환율,\r\n"
+        )
+        self.assertEqual(
+            parse_sheet_keywords(csv_text),
+            {"keywords": ["기준금리", "환율"], "keywords_us": ["Hims & Hers"]},
+        )
+
+    def test_ignores_blank_cells_and_trims_spaces(self):
+        csv_text = "한국,미국\n  금값  ,\n,\n,Nvidia\n"
+        self.assertEqual(
+            parse_sheet_keywords(csv_text),
+            {"keywords": ["금값"], "keywords_us": ["Nvidia"]},
+        )
+
+    def test_keyword_with_comma_is_kept_whole(self):
+        csv_text = '한국,미국\n"금리, 환율",\n'
+        self.assertEqual(parse_sheet_keywords(csv_text)["keywords"], ["금리, 환율"])
+
+    def test_single_column_sheet_is_ok(self):
+        csv_text = "한국\n환율\n"
+        self.assertEqual(
+            parse_sheet_keywords(csv_text),
+            {"keywords": ["환율"], "keywords_us": []},
+        )
+
+
+class TestApplySheetKeywords(unittest.TestCase):
+    def test_sheet_replaces_config_keywords(self):
+        config = {"keywords": ["옛것"], "keywords_us": ["Old"], "hours": 24}
+        sheet = {"keywords": ["새것"], "keywords_us": []}
+        merged = apply_sheet_keywords(config, sheet)
+        self.assertEqual(merged["keywords"], ["새것"])
+        self.assertEqual(merged["keywords_us"], [])
+        self.assertEqual(merged["hours"], 24)
+
+    def test_empty_sheet_keeps_config(self):
+        # 시트가 통째로 비어 있으면 실수로 지운 것일 수 있으니 config.json 을 그대로 쓴다
+        config = {"keywords": ["환율"], "keywords_us": ["Hims & Hers"]}
+        sheet = {"keywords": [], "keywords_us": []}
+        self.assertEqual(apply_sheet_keywords(config, sheet), config)
+
+    def test_no_sheet_keeps_config(self):
+        config = {"keywords": ["환율"]}
+        self.assertEqual(apply_sheet_keywords(config, None), config)
 
 
 if __name__ == "__main__":
